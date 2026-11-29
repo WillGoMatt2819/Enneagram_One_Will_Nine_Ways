@@ -185,6 +185,93 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
 :root[data-theme=dark] .start{background:#13292e;color:#e6eef0}:root[data-theme=dark] .start span{color:#9fb2b8}
 @media(max-width:600px){.core{grid-template-columns:1fr}.thead .tnum{font-size:48px}}
 @media(prefers-reduced-motion:reduce){.tile,.start{transition:none}.tile:hover,.start:hover{transform:none}}
+
+/* ===== Shadow: lantern night path ===== */
+body.night{background:#071014;background-image:radial-gradient(1px 1px at 12% 18%,rgba(255,240,210,.55),transparent 60%),radial-gradient(1px 1px at 72% 9%,rgba(255,240,210,.45),transparent 60%),radial-gradient(1.5px 1.5px at 42% 34%,rgba(255,240,210,.35),transparent 60%),radial-gradient(1px 1px at 88% 41%,rgba(255,240,210,.4),transparent 60%),radial-gradient(1px 1px at 22% 62%,rgba(255,240,210,.3),transparent 60%),radial-gradient(1.5px 1.5px at 64% 74%,rgba(255,240,210,.3),transparent 60%),radial-gradient(1px 1px at 8% 88%,rgba(255,240,210,.35),transparent 60%),radial-gradient(1px 1px at 52% 94%,rgba(255,240,210,.3),transparent 60%),radial-gradient(120% 60% at 50% 0%,#10262d 0%,#071014 60%);background-attachment:fixed;background-size:100% 100%}
+body.night .top{background:#050b0e;border-bottom:1px solid rgba(227,180,90,.25)}
+body.night footer{color:#8f9c9a;border-color:rgba(227,180,90,.18)}
+#shadow{--bg:#0b171b;--ink:#ece6d6;--mute:#a7b2ae;--teal:#e3b45a;--soft:rgba(255,231,168,.06);--line:rgba(227,180,90,.22);--card:rgba(16,32,38,.82);--coral:#ff9a76;--gold:#e3b45a;--vbg:rgba(227,180,90,.08);--pbg:rgba(227,180,90,.07);--hard:#ff8f86;color:var(--ink);color-scheme:dark}
+#shadow a{color:#ffd88a}
+#shadow .nighthero{position:relative;text-align:center;margin:-22px calc(-1*max(4vw,16px)) 18px;padding:18px max(4vw,16px) 26px;overflow:hidden}
+#shadow .lantern{width:150px;margin:0 auto;animation:sway 7s ease-in-out infinite;transform-origin:50% 0}
+#shadow .lsvg{width:100%;display:block;overflow:visible}
+#shadow .halo{animation:breathe 4s ease-in-out infinite;transform-origin:100px 150px}
+#shadow .flame{animation:flick 2.4s ease-in-out infinite;transform-origin:100px 170px}#shadow .flame2{animation:flick 1.8s ease-in-out infinite reverse;transform-origin:100px 170px}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes breathe{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes flick{0%,100%{transform:scaleY(1) skewX(0)}30%{transform:scaleY(1.08) skewX(-2deg)}60%{transform:scaleY(.95) skewX(2deg)}}
+#shadow .eyebrow{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:#e3b45a;margin:6px 0 2px;font-weight:700}
+#shadow .nighthero h1{font-family:var(--serif);font-size:clamp(38px,9vw,60px);color:#fff4dc;text-shadow:0 0 30px rgba(255,200,110,.35);margin:0}
+#shadow .nightverse{font-family:var(--serif);font-style:italic;font-size:18px;color:#e9dcc0;max-width:520px;margin:10px auto 0}
+#shadow .nightverse span{display:block;font-family:'Atkinson Hyperlegible',sans-serif;font-style:normal;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#c9a35a;margin-top:6px}
+#shadow .willnote{position:relative;background:linear-gradient(135deg,rgba(227,180,90,.12),rgba(227,180,90,.03));border:1px solid rgba(227,180,90,.35);border-radius:16px;padding:16px 18px 6px;margin:0 0 16px}
+#shadow .willnote>b{display:block;font-family:var(--serif);font-size:19px;color:#ffd88a;margin-bottom:6px}
+#shadow .willnote.in{margin:14px 0 6px}#shadow .willnote.in>b{font-size:16px}
+#shadow .willnote.end{margin-top:22px}
+#shadow .care{background:rgba(255,143,134,.08);border-left-color:#ff8f86}
+#shadow .disc{background:rgba(255,255,255,.04)}
+#shadow .typepick{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px 16px 8px;margin:6px 0 10px}
+#shadow select,#shadow input[type=text],#shadow textarea{background:#081316;color:var(--ink);border-color:rgba(227,180,90,.3)}
+#shadow textarea::placeholder,#shadow input::placeholder{color:#6f7d7a}
+#shadow .lit{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:14px;color:#d8c9a6;margin:6px 0 14px}
+#shadow .flames{display:flex;gap:3px;flex-wrap:wrap}#shadow .flames i{width:8px;height:12px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:rgba(227,180,90,.15)}#shadow .flames i.on{background:#ffcf73;box-shadow:0 0 8px #ffb347}
+#shadow .path{position:relative;padding-left:30px}
+#shadow .path::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:2px;background:linear-gradient(#e3b45a33,#e3b45a99 60%,#ffd88a);border-radius:2px}
+#shadow h3.mvmt{position:relative;font-family:var(--serif);font-size:22px;color:#fff1d2;margin:26px 0 12px;display:flex;flex-direction:column}
+#shadow h3.mvmt span{position:absolute;left:-30px;top:2px;width:28px;height:28px;border-radius:50%;background:#071014;border:2px solid #e3b45a;color:#e3b45a;font-size:12px;display:flex;align-items:center;justify-content:center;font-family:'Atkinson Hyperlegible',sans-serif;font-weight:700}
+#shadow h3.mvmt small{font-family:'Atkinson Hyperlegible',sans-serif;font-size:13px;font-weight:400;letter-spacing:.06em;color:#b9a77f;text-transform:uppercase;margin-top:2px}
+#shadow details.station{background:var(--card);border:1px solid rgba(227,180,90,.16);border-radius:14px;margin-bottom:10px;backdrop-filter:blur(2px);transition:border-color .2s,box-shadow .2s}
+#shadow details.station[open]{border-color:rgba(227,180,90,.45);box-shadow:0 0 0 1px rgba(227,180,90,.08),0 10px 30px rgba(0,0,0,.35)}
+#shadow details.station>summary{position:relative;gap:12px;justify-content:flex-start;padding:14px 16px}
+#shadow details.station>summary>span{flex:1;display:flex;flex-direction:column}
+#shadow details.station>summary b{font-family:var(--serif);font-weight:600;font-size:18px;color:#f6ecd6}
+#shadow details.station>summary em{font-style:normal;font-family:'Atkinson Hyperlegible',sans-serif;font-size:13px;font-weight:400;color:#a7b2ae;margin-top:2px}
+#shadow details.station>summary::after{color:#e3b45a}
+#shadow .lamp{position:absolute;left:-26px;top:50%;transform:translateY(-50%);width:16px;height:22px;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#122228;border:2px solid rgba(227,180,90,.45);transition:all .3s}
+#shadow details.station.on .lamp,#shadow details.station[open] .lamp{background:radial-gradient(circle at 50% 65%,#fff6d8,#ffcf73 45%,#e39a2a);border-color:#ffd88a;box-shadow:0 0 12px #ffb347,0 0 24px rgba(255,179,71,.45)}
+#shadow .card{background:rgba(8,19,22,.7)}
+#shadow .glow{background:radial-gradient(140% 120% at 0% 0%,rgba(255,207,115,.14),rgba(255,207,115,.03));border:1px solid rgba(227,180,90,.35);border-radius:14px;padding:14px 16px 4px;margin:12px 0}
+#shadow .big2{font-family:var(--serif);font-size:20px;line-height:1.45;color:#fff1d2}
+#shadow .opts button{background:#081316;border-color:rgba(227,180,90,.22);color:var(--ink)}
+#shadow .opts button.sel{background:#e3b45a;color:#1a1408;border-color:#e3b45a}
+#shadow .chip{background:#081316;color:var(--ink);border-color:rgba(227,180,90,.28)}#shadow .chip.on{background:#e3b45a;color:#1a1408;border-color:#e3b45a}
+#shadow .btn{background:#e3b45a;border-color:#e3b45a;color:#1a1408}#shadow .btn.ghost{background:transparent;color:#ffd88a}
+#shadow .dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--tc,#e3b45a);margin-right:8px;vertical-align:0;box-shadow:0 0 6px var(--tc,#e3b45a)}#shadow .dot.gold{background:#e3b45a}
+#shadow .grpcard{border:1px solid var(--line);border-radius:12px;padding:12px 14px 2px;margin:10px 0;background:rgba(8,19,22,.6)}#shadow .grpcard.mine{border-color:#e3b45a;box-shadow:0 0 18px rgba(227,180,90,.18)}
+#shadow .grpcard>b{font-family:var(--serif);font-size:18px;color:#ffd88a}#shadow .grpcard ul{list-style:none;padding:0;margin:8px 0}#shadow .grpcard li{padding:3px 0}
+#shadow .kycard{border:1px solid color-mix(in srgb,var(--tc) 50%,transparent);border-radius:16px;overflow:hidden;background:rgba(8,19,22,.7);padding:0 16px 8px}
+#shadow .kyhead{display:flex;gap:14px;align-items:center;margin:0 -16px 14px;padding:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--tc) 55%,#000),#0b171b)}
+#shadow .kyhead .kn{font-family:var(--serif);font-size:54px;line-height:.9;color:#fff;min-width:40px;text-align:center;text-shadow:0 0 18px var(--tc)}
+#shadow .kyhead small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75)}#shadow .kyhead b{display:block;font-family:var(--serif);font-size:22px;color:#fff;line-height:1.2;margin:2px 0}
+#shadow .kygrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+#shadow .kygrid>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:rgba(255,255,255,.02);font-size:15px}
+#shadow .kygrid b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--tc);margin-bottom:3px}
+#shadow .kygrid .dark{background:rgba(0,0,0,.35);border-color:rgba(255,255,255,.08)}#shadow .kygrid .gold{border-color:#e3b45a;background:rgba(227,180,90,.08)}#shadow .kygrid .gold b{color:#ffd88a}
+#shadow h4{font-family:var(--serif);font-size:17px;color:#ffd88a;margin:16px 0 6px}
+#shadow .pstep{border-left:3px solid rgba(227,180,90,.5);padding:8px 0 8px 14px;margin:12px 0}#shadow .pstep>b{display:block;color:#ffd88a;font-family:var(--serif);font-size:17px}
+#shadow .pstep.tc1,#shadow .pstep.tc2,#shadow .pstep.tc3,#shadow .pstep.tc4,#shadow .pstep.tc5,#shadow .pstep.tc6,#shadow .pstep.tc7,#shadow .pstep.tc8,#shadow .pstep.tc9{border-left-color:var(--tc)}
+#shadow .opppair{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:6px 0 10px;text-align:center}#shadow .opppair span{font-family:var(--serif);font-size:20px;color:#fff1d2;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:10px;padding:6px 12px}#shadow .opppair i{font-size:13px;color:#b9a77f}
+#shadow .hardcard{border:1px solid color-mix(in srgb,var(--tc) 45%,transparent);border-radius:12px;padding:10px 14px 2px;margin:10px 0;background:rgba(8,19,22,.6)}
+#shadow details.more>summary{cursor:pointer;color:#ffd88a;font-weight:700;padding:8px 0;min-height:44px}
+#shadow .ctable{display:grid;gap:8px}#shadow .ctable>div{border:1px solid var(--line);border-radius:12px;padding:10px 14px 2px;background:rgba(8,19,22,.6)}#shadow .ctable b{color:#ffd88a;font-family:var(--serif);font-size:17px}#shadow .ctable span{color:#b9a77f;font-weight:700}
+#shadow .famrow{border:1px solid var(--line);border-radius:12px;padding:4px 12px 12px;margin:10px 0;background:rgba(8,19,22,.5)}
+#shadow .fammap{display:block;width:min(320px,90%);margin:14px auto;background:radial-gradient(circle,rgba(227,180,90,.08),transparent 70%);border-radius:50%}
+#shadow .kymsg{border:1px dashed rgba(227,180,90,.4);border-radius:12px;padding:12px 14px 4px;margin:14px 0}
+#shadow .timer{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:8px 0}#shadow .timer b{font-family:var(--serif);font-size:30px;color:#ffd88a;min-width:3.2em}#shadow .timer span{flex:1;min-width:8em;color:#a7b2ae;font-size:14px}
+#shadow .yeslist{list-style:none;padding:0}#shadow .yeslist li{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:8px 0}#shadow .yeslist li.done span{color:#ffd88a}
+#shadow ol.chap{padding-left:20px}#shadow ol.chap li{margin:8px 0}#shadow ol.chap b{display:block;color:#ffd88a}#shadow ol.chap span{font-size:15px;color:#c9c2b0}
+#shadow .story{border:1px solid var(--line);border-radius:14px;padding:14px 16px 4px;margin:14px 0;background:rgba(8,19,22,.6)}#shadow .story>b{font-family:var(--serif);font-size:19px;color:#fff1d2;display:block;margin-bottom:6px}
+#shadow .jtable{display:grid;gap:6px}
+#shadow .jrow{display:grid;grid-template-columns:2em 6.5em minmax(0,1fr) 1.2em 7.5em;align-items:center;gap:8px;border:1px solid color-mix(in srgb,var(--tc) 30%,transparent);border-left:4px solid var(--tc);border-radius:10px;padding:8px 10px;background:rgba(8,19,22,.6);font-size:14px}
+#shadow .jrow.mine{box-shadow:0 0 16px color-mix(in srgb,var(--tc) 40%,transparent)}
+#shadow .jn{font-family:var(--serif);font-size:22px;color:var(--tc)}#shadow .jsin{font-weight:700;color:#e9dcc0}#shadow .jprog{color:#a7b2ae}#shadow .jarrow{color:#e3b45a}#shadow .jstr{color:#ffd88a;font-weight:700}
+#shadow .layer{border-left-color:rgba(227,180,90,.35)}#shadow .layer b{color:#ffd88a}
+#shadow .layer.l1{border-color:#3d5f66}#shadow .layer.l2{border-color:#6c7f74}#shadow .layer.l3{border-color:#a08a5a}#shadow .layer.l4{border-color:#c99a45}#shadow .layer.l5{border-color:#ffd88a}
+#shadow .steps i{background:rgba(227,180,90,.15)}#shadow .steps i.on{background:#e3b45a}
+#shadow .sr .t{background:rgba(255,255,255,.06)}
+#shadow dt{color:#ffd88a}#shadow .symbol{max-width:100%}
+@media(max-width:600px){#shadow .kygrid{grid-template-columns:1fr}#shadow .jrow{grid-template-columns:2em minmax(0,1fr) 1em minmax(0,1fr);grid-template-areas:"n s a t" "p p p p"}#shadow .jn{grid-area:n}#shadow .jsin{grid-area:s}#shadow .jarrow{grid-area:a}#shadow .jstr{grid-area:t}#shadow .jprog{grid-area:p;font-size:13px}}
+@media(prefers-reduced-motion:reduce){#shadow .lantern,#shadow .halo,#shadow .flame,#shadow .flame2{animation:none}}
 </style>
 </head>
 <body>
@@ -317,6 +404,13 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
     <p>They answer different questions. Myers-Briggs asks how you prefer to operate. The Enneagram asks why, and what you are protecting. Studies summarized in a review of the Wagner Enneagram test found some overlap: 1s leaned toward Judging, 3s, 7s, and 8s toward Extraversion, and 5s and 6s toward Introversion. Any type can show up with any Myers-Briggs profile.</p>
   </div></details>
 
+  <details class="acc"><summary>Three ways we react under stress</summary><div class="in">
+    <p>Margaret Frings Keyes noticed that when something suddenly goes wrong, each type reaches first for one of three survival reactions. Feelings are tools, not enemies. The trouble comes when one reaction runs every time, whether it fits or not.</p>
+    <ul><li><b>Anger, or fight (8, 9, 1).</b> Eights say it out loud. Nines resist quietly and go stubborn. Ones hold it in as resentment.</li>
+    <li><b>Fear, or flight (5, 6, 7).</b> Fives pull back and go quiet. Sixes go on high alert, then run or charge straight at the fear. Sevens distract themselves with plans and fun.</li>
+    <li><b>Pushing it down, or submit (2, 3, 4).</b> Twos turn to other people's feelings, Threes to approval and the next task, and Fours to imagination and longing. A low, depressed feeling shows up only when stress gets heavy, and Keyes says it can be the first step out.</li></ul>
+    <p>Keyes also names each type's pattern as a "program" with two words, like Perfection with Resentment for the One. The second word is the shadow, and it's where the energy for change is hiding.</p><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p>
+  </div></details>
   <details class="acc"><summary>Passions and virtues for each type</summary><div class="in">
     <p>Long before the modern Enneagram, Christian writers such as Evagrius and Gregory the Great described patterns that pull the heart away from God. The Enneagram tradition names one passion for each type: a root struggle, or besetting pattern. A virtue grows in its place as God heals it.</p>
     <p><b>An important distinction.</b> Emotions are not sins. God made us to feel anger, fear, and desire. Scripture says, “In your anger do not sin” (Ephesians 4:26, NIV, excerpt), and Jesus Himself was angry at hard hearts (Mark 3:5) and deeply distressed in Gethsemane. A passion is what happens when a good, God-given drive gets bent: anger hardens into resentment, healthy caution becomes fear that rules instead of trust, desire for strength becomes a craving for control.</p>
@@ -353,6 +447,9 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <p class="small">Tap a number to open that pairing.</p>
   <div class="pairgrid" id="pairGrid"></div>
     <div class="disc" data-disc="pairs"></div>
+<div class="card"><h3 style="margin-top:0">When you see each other's shadow</h3>
+<p>Keyes noticed that we see a partner's shadow more clearly than anyone's, and fight hardest against seeing our own. We're often drawn to someone because they carry what we've pushed down. A careful Four may love a Seven's playfulness, then later call the same quality irresponsible.</p>
+<ul><li><b>It goes both ways.</b> Whatever I say about them, they could say about me.</li><li><b>Look for the opposite feeling.</b> "Leave me alone" can mean "please don't go."</li><li><b>Notice what isn't being said or done.</b></li><li><b>Watch the thin line.</b> Honest anger can slide into quiet cruelty, and self-pity into self-indulgence, without our noticing we crossed it.</li></ul><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p></div>
 </section>
 
 <section class="view" id="family">
@@ -361,7 +458,12 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <label>What you notice in the child (pick one or more)</label><div class="chips" id="fkChips" role="group" aria-label="What you notice in the child"></div>
   <label for="fp">Your type (optional)</label><select id="fp"></select>
   <div id="famBox"></div>
-  <div class="disc" data-disc="short"></div>
+  <div class="card"><h3 style="margin-top:0">What children carry</h3>
+<p>Every child needs to be loved and cared for, and to have a safe base to explore from and become themselves. Keyes points out that kids absorb short messages from us, in words and in how we act: "work hard," "don't be a bother," "be careful." Years later, a parent's "work hard" can become a grown child's "I'm a hard worker, maybe a workaholic."</p>
+<p>Family counselors also notice that one child can end up carrying the shadow of the whole family. When a child's behavior is hard, it may be pointing at something the family hasn't faced. The help comes when the family looks for what that behavior is saying and makes room for the child's view.</p>
+<p><b>A question for parents:</b> which of the messages you grew up with do you hear coming out of your own mouth? Which ones do you want to keep, and which do you want to end with you?</p>
+<p class="small">This is for understanding yourself as a parent. It's not a way to diagnose or label a child.</p><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p></div>
+<div class="disc" data-disc="short"></div>
 </section>
 
 <section class="view" id="reflect">
@@ -373,6 +475,9 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <label for="jText">Journal entry</label><textarea id="jText" rows="4" placeholder="What is God showing you today?"></textarea>
   <div class="row"><button class="btn" id="jSave">Save entry</button><span class="small" id="jMsg"></span></div>
   <ul class="jour" id="jList"></ul>
+<div class="card"><h3 style="margin-top:0">Two big questions</h3>
+<p>Margaret Frings Keyes borrows these from the monk Thomas Merton:</p><ul><li>What am I living for?</li><li>What is keeping me from living fully for it?</li></ul>
+<p>And one from Anthony de Mello: it's hard to feel depressed and grateful at the same time. Before you close the journal, write one thing you're thankful for.</p></div>
 </section>
 
 <section class="view" id="books">
@@ -422,7 +527,15 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <details class="acc"><summary>Using it in a family or small group</summary><div class="in">
     <ul><li>Let each person choose their own type. Never type someone else out loud.</li><li>Share what you are learning about yourself before commenting on anyone else.</li><li>Use it to make room for each other, not to excuse behavior. "I'm an 8" is an explanation, not a permission slip.</li><li>Pray for each other by type: for the 6's courage, the 2's rest, the 9's voice.</li><li>Affirm each child's uniqueness and gifts, as Conver encouraged, without labeling them.</li></ul>
   </div></details>
-  <div class="disc" data-disc="short"></div>
+  <div class="card"><h3 style="margin-top:0">Shadow, confession, and grace</h3>
+<p><b>"You are the man!"</b> When the prophet Nathan confronted King David (2 Samuel 12:7, NIV), he cut through David's self-deception with one story. Keyes uses this moment to show how conscience breaks through denial, especially for the strong-willed Eight in all of us.</p>
+<p><b>Mercy over wrath.</b> Keyes quotes a prayer, "May My mercy overcome My wrath," and calls it Hebrew Scripture. It actually comes from the Talmud (Berakhot 7a), a Jewish writing, not the Bible. Scripture says something close:</p>
+<div class="verse">Mercy triumphs over judgment.<cite>James 2:13, NIV (excerpt)</cite></div>
+<div class="verse">In wrath remember mercy.<cite>Habakkuk 3:2, NIV (excerpt)</cite></div>
+<p><b>Betrayal.</b> Jesus was betrayed by Judas, denied by Peter, and felt forsaken on the cross. He knows that hurt from the inside, and He restored Peter afterward.</p>
+<p><b>One path, followed long enough.</b> Keyes says to choose one spiritual path and stay with it long enough for it to change you, and that it's easier to work within your own faith tradition. For us, that's following Jesus.</p>
+<p><b>Silence.</b> She also recommends silence: stop doing, then look and listen. "Be still, and know that I am God" (Psalm 46:10, NIV).</p><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p></div>
+<div class="disc" data-disc="short"></div>
 </section>
 
 <section class="view" id="team">
@@ -442,7 +555,11 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <details class="acc"><summary>The Process Enneagram</summary><div class="in">
     <p>Gurdjieff taught the nine-pointed figure as a picture of processes, not personalities. Richard Knowles, working at DuPont starting in 1987, turned that idea into the Process Enneagram: a way for groups to work through a complex problem by talking through points such as identity, intention, structure, relationships, current state, tension, strategy, and learning. Catherine Taylor's 2013 guide describes using it to facilitate teams. It is a different use of the same symbol.</p>
   </div></details>
-  <div class="disc" data-disc="short"></div>
+  <div class="card"><h3 style="margin-top:0">Leading through conflict</h3>
+<p>Keyes describes three kinds of leaders. Power leaders lean on control, and she links them to the One, Three, and Eight strategies. Relationship leaders hear feelings: the Two, Four, and Six. Visionary leaders reframe and see new possibilities: the Five, Seven, and Nine. When a group needs healing, she says the relationship and visionary leaders often matter most, and many of them don't realize they're leading.</p>
+<ul><li><b>Groups have shadows too.</b> They find scapegoats or all go along to avoid conflict. Ask: who benefits? Treat doubt as useful.</li><li><b>Groups grow in spurts.</b> Conflict, then time to absorb what was learned, then trying it out.</li><li><b>Small steps feed back.</b> An intervention that seems tiny can change the whole system.</li><li><b>Give each side its dignity.</b> Healing starts only when people agree to look at the problem directly.</li></ul>
+<p class="small">A team map can start a better conversation. It can't predict who will lead well.</p></div>
+<div class="disc" data-disc="short"></div>
 </section>
 
 <section class="view" id="health">
@@ -454,7 +571,10 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
   <div id="healthBox"></div>
   <div class="card"><h3 style="margin-top:0">Body signs anyone may notice</h3><p>Jaw or shoulder tension, poor sleep, an upset stomach, exhaustion, and changes in appetite can happen to anyone under stress, whatever their type. They can also have medical causes. They are not clues to your personality. If a symptom is new, strong, or lasting, get it checked.</p></div>
   <p class="small">Studies on resilience, stress, and heart health are summarized with their limits on <a href="#research">What research says</a>.</p>
-  <div class="disc" data-disc="short"></div>
+  <div class="card"><h3 style="margin-top:0">When feelings get stuck in the body</h3>
+<p>Keyes describes how a feeling is meant to move: something happens, we notice, we size it up, and we act, with our face, breath, and voice carrying it out. When we keep blocking one feeling, it settles into the muscles. Think of a boy trying not to cry: stiff shoulders, tight mouth, held breath. Over time it gets harder to feel or let go of anything.</p>
+<p>In mild or moderate forms, anger, anxiety, and feeling low can be signals that something needs attention. Keyes says we often numb them with work, screens, food, or drink instead. Severe or lasting symptoms are different. Immobilizing depression, terror, or rage may need outside help first, and that's not a failure.</p><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p></div>
+<div class="disc" data-disc="short"></div>
 </section>
 
 <section class="view" id="research">
@@ -466,53 +586,171 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
 </section>
 
 <section class="view" id="shadow">
-  <div class="hero shadowhero">
-    <div id="shadowHeroSym"></div>
-    <h1>Shadow work</h1>
-    <p>Bringing what is hidden into the light, where grace can work.</p>
+  <div class="nighthero">
+    <div class="lantern" id="lanternArt" aria-hidden="true"></div>
+    <p class="eyebrow">Shadow work</p>
+    <h1>Into the Light</h1>
+    <p class="nightverse">“Your word is a lamp for my feet, a light on my path.”<span>Psalm 119:105, NIV</span></p>
   </div>
-  <div class="verse">But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus, his Son, purifies us from all sin.<cite>1 John 1:7, NIV</cite></div>
-  <div class="disc" data-disc="full"></div>
-  <div class="care">Shadow work can stir up strong feelings and old memories. Go slowly. Stop when you need to. Talk with someone you trust, a pastor, or a licensed counselor. In crisis, call or text <b class="emnum">988</b>. If anyone is in danger, call <b class="emnum">911</b>.</div>
-  <label for="shType">Your type for this section</label><select id="shType"></select>
-  <p class="small" id="shTypeNote"></p>
 
-  <details class="acc" open><summary>What shadow work is</summary><div class="in">
-    <p><b>The shadow</b> is a word from the psychologist Carl Jung for the parts of ourselves we reject, hide, or cannot see. We push them out of sight because at some point they felt unsafe, unacceptable, or unloved. Margaret Frings Keyes connected the shadow to the Enneagram, showing that each type has its own pattern of what gets pushed away.</p>
-    <p><b>Why it matters.</b> What we hide does not disappear. It leaks out sideways: in overreactions, in what irritates us about other people, in habits we cannot explain, and in how we act under stress.</p>
-    <p><b>Projection.</b> We often see our own hidden traits most clearly in other people. A strong, repeated reaction to someone is a signal worth looking at. Jesus put it plainly: “Why do you look at the speck of sawdust in your brother's eye and pay no attention to the plank in your own eye?” (Matthew 7:3, NIV)</p>
-    <p><b>The golden shadow.</b> Not everything in the shadow is dark. We also hide good gifts we were told were not allowed: playfulness, tenderness, a clear voice, rest. Shadow work brings those back too.</p>
-    <p><b>A Christian view.</b> Scripture calls this walking in the light. We bring what is hidden before God, not to be condemned, but to be forgiven, healed, and made whole. “If we confess our sins, he is faithful and just and will forgive us our sins and purify us from all unrighteousness.” (1 John 1:9, NIV)</p>
-    <p><b>What it is not.</b> It is not digging for blame, reliving trauma alone, or labeling yourself as bad. It is not therapy. It is honest, gentle self-examination, ideally with God and a trusted companion.</p>
+  <div class="willnote"><b>From Will</b>
+    <p>This is my favorite part of the app, and the hardest. I see a lot of One with a Two wing in myself, so my shadow usually shows up as resentment I call responsibility, and help that quietly wants a thank-you. None of us can see our own back. Shadow work is asking God, and people we trust, to hold up the light so we can see what's there.</p>
+    <p>Take it one lamp at a time. You don't have to finish the path. You can stop anywhere, for as long as you need.</p>
+  </div>
+
+  <div class="care">Shadow work can stir up strong feelings and old memories. Go slowly. Stop when you need to. Talk with someone you trust, a pastor, or a licensed counselor. In crisis, call or text <b class="emnum">988</b>. If anyone is in danger, call <b class="emnum">911</b>.</div>
+  <div class="disc" data-disc="full"></div>
+
+  <div class="typepick">
+    <label for="shType">Your type for this path</label><select id="shType"></select>
+    <p class="small" id="shTypeNote"></p>
+  </div>
+  <div class="lit" id="litBar" aria-live="polite"></div>
+
+  <div class="path">
+
+  <h3 class="mvmt"><span>I</span>Look honestly<small>Going down into what's true</small></h3>
+
+  <details class="acc station" data-st="what"><summary><i class="lamp"></i><span><b>What shadow work is</b><em>The shadow, projection, the gold in the dark</em></span></summary><div class="in">
+    <p><b>The shadow</b> is Carl Jung's word for the parts of ourselves we push out of sight because, at some point, they felt unsafe, unacceptable, or unloved. Margaret Frings Keyes tied the shadow to the Enneagram. In her view, each type grows up running a kind of "program": a set of habits that decides what we notice, which feelings we let out, and which choices we can even see. What the program rejects goes into the shadow.</p>
+    <p><b>It doesn't disappear.</b> What we hide leaks out sideways: in overreactions, in what bugs us about other people, in habits we can't explain, and in how we act under stress. Keyes says the shadow embarrasses us. It runs straight into our wish to look faultless. It's always easier to name someone else's type than to own our own shadow.</p>
+    <p><b>"I don't know what got into me."</b> Saying that honestly can be the first step. Owning the shadow doesn't mean calling yourself evil, and it doesn't mean pretending you're beyond right and wrong. It means you're no longer blind to it, so you can't keep blaming it on someone else.</p>
+    <p><b>Projection.</b> We see our own hidden traits most clearly in other people. A strong, repeated reaction to someone is worth a closer look. Jesus put it plainly:</p>
+    <div class="verse">Why do you look at the speck of sawdust in your brother's eye and pay no attention to the plank in your own eye?<cite>Matthew 7:3, NIV</cite></div>
+    <p><b>The gold in the dark.</b> Not everything in the shadow is bad. We also bury good gifts we were told weren't allowed: playfulness, tenderness, a clear voice, rest. Keyes is clear that the shadow itself is not evil. Once it's seen and owned, it brings energy, strength, and direction.</p>
+    <p><b>A Christian view.</b> Scripture calls this walking in the light. We bring what's hidden to God, not to be condemned, but to be forgiven and made whole.</p>
+    <div class="verse">But if we walk in the light, as he is in the light, we have fellowship with one another, and the blood of Jesus, his Son, purifies us from all sin.<cite>1 John 1:7, NIV</cite></div>
+    <p><b>What it is not.</b> It isn't digging for blame, reliving trauma alone, or labeling yourself as bad. It isn't therapy. It's honest, gentle self-examination, best done with God and someone you trust.</p>
   </div></details>
 
-  <details class="acc"><summary>Your type's shadow map</summary><div class="in">
+  <details class="acc station" data-st="react"><summary><i class="lamp"></i><span><b>Your first reaction</b><em>Fight, flight, or shut down</em></span></summary><div class="in">
+    <p>Keyes opens her book with a near-miss at an intersection. Picture it: you're driving, someone runs the light, and you both slam on the brakes. Nobody's hurt. Which of these sounds most like you in the next ten minutes?</p>
+    <div class="opts" id="carOpts"></div>
+    <div id="carBox"></div>
+    <h3>Three ways we react under sudden stress</h3>
+    <p>Keyes groups the nine types by the reaction they reach for first. Feelings aren't the enemy. They're survival tools. The trouble is when one habit runs every time, even when it doesn't fit.</p>
+    <div id="groupBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="profile"><summary><i class="lamp"></i><span><b>Your type's shadow profile</b><em>Keyes's program for your number</em></span></summary><div class="in">
+    <p>Keyes names each program with two words. The first is how we justify the habit. The second is its shadow companion, and that second word is where the energy for change is hiding. Read slowly and ask whether it fits.</p>
+    <div id="kyBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="map"><summary><i class="lamp"></i><span><b>Your type's shadow map</b><em>Mask, hidden, leaks, gift</em></span></summary><div class="in">
     <p>Each layer goes a little deeper: what you show, what you hide, how it leaks out, and the gift waiting underneath.</p>
     <div id="mapBox"></div>
   </div></details>
 
-  <details class="acc"><summary>Images and symbols</summary><div class="in">
-    <p>Shadow material often shows up first as pictures, not words. Depth psychologist Gina Thomas asked people of types 3, 6, and 9 to describe and draw images for their struggle and for their freedom. Tap a type to see what they found.</p>
+  <details class="acc station" data-st="theyi"><summary><i class="lamp"></i><span><b>Change "they" to "I"</b><em>Find the one that stings</em></span></summary><div class="in">
+    <p>Keyes suggests reading all nine descriptions and then going back to the one that feels most familiar. Read it again, and this time swap "they" for "I." Below are nine short self-descriptions with no numbers attached. Tap the one that stings a little, not the one you'd like to be.</p>
+    <div class="opts" id="theyOpts"></div>
+    <div id="theyBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="mirror"><summary><i class="lamp"></i><span><b>The mirror</b><em>What bothers you in others, and taking it back</em></span></summary><div class="in">
+    <p>Tap the traits in other people that bother you most, the ones that get a bigger reaction than they deserve. Pick up to three.</p>
+    <div class="chips" id="mirrorChips"></div>
+    <div id="mirrorBox"></div>
+    <h3>Taking back a projection: five steps</h3>
+    <p>Keyes, drawing on Marie-Louise von Franz, describes how a projection comes home. Think of one person who gets under your skin, then walk the steps. The other person usually does have a small "hook" for us to hang it on. We just make it bigger and miss the matching thing in ourselves.</p>
+    <div id="projBox"></div>
+    <p class="small">Keyes notes what changes on the far side of this: when I know I can be blind and fearful too, I'm kinder to other people who stumble, I forgive myself more easily, and I get back the energy the projection was using up.</p>
+  </div></details>
+
+  <details class="acc station" data-st="opp"><summary><i class="lamp"></i><span><b>The opposite underneath</b><em>What isn't being said</em></span></summary><div class="in">
+    <p>Keyes gives three tools for any conflict, inside or out:</p>
+    <ol>
+      <li><b>It goes both ways.</b> Whatever I say about them, they could say about me. If people irritate me, I irritate people too.</li>
+      <li><b>Every strong feeling has its opposite nearby.</b> Love and anger. Control and wanting to let go. "Leave me alone" can mean "please don't go."</li>
+      <li><b>Notice what didn't happen.</b> What isn't being said? What isn't being done?</li>
+    </ol>
+    <p>Tap the strong feeling you're carrying right now.</p>
+    <div class="chips" id="oppChips"></div>
+    <div id="oppBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="img"><summary><i class="lamp"></i><span><b>Images and symbols</b><em>When it shows up as a picture first</em></span></summary><div class="in">
+    <p>Shadow material often shows up as pictures before words. Depth psychologist Gina Thomas asked people of types 3, 6, and 9 to draw images of their struggle and their freedom. Keyes adds that a small image, barely glimpsed, can carry a big insight. Tap a type to see what they found.</p>
     <div class="chips" id="imgChips"></div><div id="imgBox"></div>
     <h3>Find your own image</h3>
-    <ol><li>Think of a time your pattern took over. If it were a picture, weather, animal, or place, what would it be?</li><li>Now think of a time you felt free of it. What picture fits that?</li><li>Draw or describe both. Pray over them. Ask God what He wants you to notice.</li></ol>
+    <ol><li>Think of a time your pattern took over. If it were a picture, weather, an animal, or a place, what would it be?</li><li>Now think of a time you felt free of it. What picture fits that?</li><li>Draw or describe both. Pray over them. Ask God what He wants you to notice.</li></ol>
     <label for="imgText">Your images</label><textarea id="imgText" rows="3" placeholder="My image when the pattern takes over... My image when I am free..."></textarea>
     <div class="row"><button class="btn" id="imgSave">Save to journal</button><span class="small" id="imgMsg"></span></div>
   </div></details>
 
-  <details class="acc"><summary>The mirror: what bothers you in others</summary><div class="in">
-    <p>Tap the traits in other people that bother you most, the ones that get a stronger reaction than they deserve. Pick up to three.</p>
-    <div class="chips" id="mirrorChips"></div>
-    <div id="mirrorBox"></div>
+  <h3 class="mvmt"><span>II</span>Work it through<small>The climb</small></h3>
+
+  <details class="acc station" data-st="hard"><summary><i class="lamp"></i><span><b>What your hard feeling may be asking</b><em>Anger, fear, and feeling low as signals</em></span></summary><div class="in">
+    <p>We usually treat anger, anxiety, and feeling low as problems to numb with work, screens, food, or busyness. Keyes sees them differently. In mild or moderate forms, they're signals that something needs attention, and they may be the very thing that moves us out of an old habit. A feeling hangs around when it isn't the right tool for the job. Often a different feeling is needed.</p>
+    <div id="hardBox"></div>
+    <div class="care">Feelings that won't lift, panic, rage, or not being able to function are not just signals to sit with. They can be medical concerns, and they deserve a conversation with a doctor or counselor. If you're having thoughts of harming yourself, call or text <b class="emnum">988</b>.</div>
   </div></details>
 
-  <details class="acc"><summary>Defense mechanisms</summary><div class="in">
-    <p>A defense mechanism is a habit the mind uses to avoid feeling something painful. Each type has a favorite way of protecting itself from what it fears. Teachers such as Claudio Naranjo, Helen Palmer, and Jerome Wagner link one main defense to each type. Defenses are not sins in themselves. They kept us safe once. The trouble is that they keep running long after the danger has passed, and they keep the shadow hidden.</p>
+  <details class="acc station" data-st="emo"><summary><i class="lamp"></i><span><b>Hidden emotions by center</b><em>Acted out, denied, turned inward</em></span></summary><div class="in">
+    <p>Each center carries one core emotion. Within each center, one type tends to act it out, one tends to deny it, and one tends to turn it inward. What gets denied becomes shadow. Tap a center.</p>
+    <div class="chips" id="emoChips"></div>
+    <div id="emoSym"></div><div id="emoBox"></div>
+    <h3>When a feeling gets stuck</h3>
+    <p>Keyes walks through how a feeling is supposed to work: something happens, we notice it, we size it up, and we act. Our face, breath, and voice carry it out. When we keep blocking one feeling, it clogs the whole line. Think of a boy trying not to cry: stiff shoulders, tight mouth, held breath. Over time that blocking settles into the muscles, and it gets harder to feel or let go of anything. Recovery lets the body loosen too.</p>
+    <p>She compares feelings to a garden. They need weeding, watering, and sorting. Chasing "highs" like rage or terror is a weed. It tries to freeze a moment instead of letting a feeling run its course and finish.</p>
+  </div></details>
+
+  <details class="acc station" data-st="def"><summary><i class="lamp"></i><span><b>Defense mechanisms</b><em>How the mind protects itself</em></span></summary><div class="in">
+    <p>A defense mechanism is a habit the mind uses to avoid feeling something painful. Teachers such as Claudio Naranjo, Helen Palmer, Jerome Wagner, and Margaret Frings Keyes link one main defense to each type. Defenses aren't sins in themselves. They kept us safe once. The trouble is they keep running long after the danger has passed, and they keep the shadow hidden.</p>
     <div id="defBox"></div>
   </div></details>
 
-  <details class="acc"><summary>Daily shadow examen (a look back with God)</summary><div class="in">
-    <p>A five-step check-in, based on the old Christian practice of the examen: taking a few minutes to look back on your day with God. Use it after a moment when your reaction was bigger than the situation. It takes about three minutes.</p>
+  <details class="acc station" data-st="dodge"><summary><i class="lamp"></i><span><b>How I dodge it</b><em>Catch the escape as it happens</em></span></summary><div class="in">
+    <p>Every program has favorite ways of slipping out of the hard moment. Keyes lists them most clearly for Sevens, but every number has its own. Tap the ones you caught yourself doing this week. Naming it is half the work.</p>
+    <div id="dodgeBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="stress"><summary><i class="lamp"></i><span><b>Stress: when the shadow shows up</b><em>Where the pattern slides</em></span></summary><div class="in">
+    <p>Under stress, each type slides toward the average habits of another number. This is often where the shadow shows most clearly, because stress wears down the energy we use to keep things hidden. Keyes also describes the reverse: when stress is low, we can pick up the healthy side of the neighboring point.</p>
+    <div id="stressSym"></div><div id="stressBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="betray"><summary><i class="lamp"></i><span><b>Betrayal and forgiveness</b><em>A guided walk through one hurt</em></span></summary><div class="in">
+    <div class="care"><b>Before you start:</b> this asks you to remember a time you were betrayed. If the betrayal involved abuse or violence, or if it's still happening, please don't do this alone. Talk with a licensed counselor or a trusted pastor first. Nothing you write here is saved unless you choose to save it.</div>
+    <button class="btn ghost" id="betOpen">I understand, start</button>
+    <div id="betWrap" class="hide"></div>
+  </div></details>
+
+  <details class="acc station" data-st="pair"><summary><i class="lamp"></i><span><b>Shadow between two people</b><em>When two programs collide</em></span></summary><div class="in">
+    <p>Close relationships press on each other's shadows. Keyes noticed that we see our partner's shadow more clearly than anyone's, and fight hardest against seeing our own projections. We're often drawn to someone because they carry what we've pushed down, and later that same quality is what drives us crazy.</p>
+    <div class="two"><div><label for="sa">You</label><select id="sa"></select></div><div><label for="sb">The other person</label><select id="sb"></select></div></div>
+    <div id="spBox"></div>
+    <h3>Four levels of conflict</h3>
+    <div id="conflictBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="family"><summary><i class="lamp"></i><span><b>Family map</b><em>Messages we carried out of childhood</em></span></summary><div class="in">
+    <div class="care"><b>Before you start:</b> this asks about your family growing up. It may stir up memories. It doesn't say what happened to you or why, and it doesn't diagnose anything. If memories of abuse or trauma come up, stop and talk with a licensed counselor. Nothing here is saved unless you tap save.</div>
+    <button class="btn ghost" id="famOpen">I understand, show this part</button>
+    <div id="famWrap" class="hide"></div>
+  </div></details>
+
+  <details class="acc station" data-st="early"><summary><i class="lamp"></i><span><b>Early life messages</b><em>What a child may have longed to hear</em></span></summary><div class="in">
+    <div class="care"><b>Before you open this:</b> this part talks about childhood and the messages children can absorb. It may stir up memories. It doesn't say what happened to you, and it doesn't diagnose anything. Take it slowly, or skip it.</div>
+    <button class="btn ghost" id="earlyOpen">I understand, show this part</button>
+    <div id="earlyWrap" class="hide">
+      <p>Riso and Hudson describe a lost childhood message for each type: something a child longed to hear and may not have heard enough. Keyes describes the other side: short messages a child may have absorbed, and the decision the child made to survive them. Many people find these themes in their story. Many don't. A type isn't caused by any one event. Temperament, family, culture, and countless experiences all play a part.</p>
+      <div id="earlyBox"></div>
+      <div class="care">If this brings up pain from your past, you don't have to carry it alone. A licensed counselor can help, and so can a trusted pastor or friend. In crisis, call or text <b class="emnum">988</b>.</div>
+    </div>
+  </div></details>
+
+  <details class="acc station" data-st="letters"><summary><i class="lamp"></i><span><b>Finishing old business</b><em>Letters, a parent's story, and gratitude</em></span></summary><div class="in">
+    <div class="care"><b>Before you start:</b> this is the deepest exercise on the path. Keyes adapted it from intensive therapy, where people have a counselor beside them. Do it slowly, maybe over several weeks, and with someone you trust nearby. You never have to send these letters. Your parent as they are now is not the parent of your childhood.</div>
+    <button class="btn ghost" id="letOpen">I understand, show this part</button>
+    <div id="letWrap" class="hide"></div>
+  </div></details>
+
+  <h3 class="mvmt"><span>III</span>Walk in the light<small>Daily practice and new choices</small></h3>
+
+  <details class="acc station" data-st="examen"><summary><i class="lamp"></i><span><b>Daily shadow examen</b><em>A three-minute look back with God</em></span></summary><div class="in">
+    <p>A five-step check-in based on the old Christian practice of the examen: a few minutes looking back on your day with God. Use it after a moment when your reaction was bigger than the situation.</p>
     <div class="card" id="exBox"></div>
     <h3>Your patterns</h3>
     <p class="small">Built from your saved check-ins. Stays on this device.</p>
@@ -521,50 +759,65 @@ h3.grp::after{content:"";flex:1;height:2px;border-radius:2px;background:var(--gc
     <ul class="jour" id="exList"></ul>
   </div></details>
 
-  <details class="acc"><summary>Hidden emotions by center</summary><div class="in">
-    <p>Each center carries one core emotion. Within each center, one type tends to act it out, one tends to deny it, and one tends to turn it inward. What is denied becomes shadow. Tap a center.</p>
-    <div class="chips" id="emoChips"></div>
-    <div id="emoSym"></div><div id="emoBox"></div>
-    <p class="small">Anxiety, anger, and depression can also be medical concerns. Ongoing low mood, panic, or rage deserves a conversation with a doctor or counselor.</p>
+  <details class="acc station" data-st="meet"><summary><i class="lamp"></i><span><b>The inner meeting</b><em>Give each part of you a voice</em></span></summary><div class="in">
+    <p>We act differently at work, at home, and around our parents. Sometimes two parts of us pull in opposite directions and we feel stuck. Fritz Perls called the two loudest ones "topdog," which always knows what the other "should" do, and "underdog." Keyes suggests imagining the nine programs as nine parts inside you, then calling them to a meeting. Don't treat any one of them as the real you. Each is a role you play.</p>
+    <p>Pick the parts that showed up this week. You chair the meeting, and you make the decisions.</p>
+    <div class="chips" id="partChips"></div>
+    <div id="meetBox"></div>
   </div></details>
 
-  <details class="acc"><summary>Stress: when the shadow shows up</summary><div class="in">
-    <p>Under stress, each type slides toward the average habits of another number. This is often where the shadow shows up most clearly, because stress wears down the energy we use to keep things hidden.</p>
-    <div id="stressSym"></div><div id="stressBox"></div>
+  <details class="acc station" data-st="observe"><summary><i class="lamp"></i><span><b>Watching without judging</b><em>Self-observation, silence, and saying yes</em></span></summary><div class="in">
+    <p>Keyes says understanding your type is only the start. Changing it takes self-observation: part of you quietly noticing while the rest of you does ordinary life. It isn't self-analysis. It's closer to how I'd watch a patient: gathering data before deciding what it means. Attention is like a weak muscle that gets stronger with use.</p>
+    <p>Her rule for it: know what is so, no matter how I wish it were. Watch four kinds of data: what you feel, what your body is doing, what your mind is focused on, and the connections you start to notice.</p>
+    <div id="obsBox"></div>
   </div></details>
 
-  <details class="acc"><summary>Shadow between two people</summary><div class="in">
-    <p>Close relationships press on each other's shadows. Pick two types to see what each tends to react to, and how to handle it when it happens.</p>
-    <div class="two"><div><label for="sa">You</label><select id="sa"></select></div><div><label for="sb">The other person</label><select id="sb"></select></div></div>
-    <div id="spBox"></div>
+  <details class="acc station" data-st="talk"><summary><i class="lamp"></i><span><b>Listening talks</b><em>A practice for two</em></span></summary><div class="in">
+    <p>Keyes recommends doing this with a group or one trusted friend. It isn't a discussion. One person talks for 15 minutes about one part of their program while the other listens, without words, sounds, or nods. Then you switch. Then you share what it was like. One topic per meeting. Next time, the next topic.</p>
+    <div id="talkBox"></div>
   </div></details>
 
-  <details class="acc"><summary>Practices for bringing it into the light</summary><div class="in">
-    <p>Pick one practice and try it this week. Small and steady beats big and rare.</p>
+  <details class="acc station" data-st="life"><summary><i class="lamp"></i><span><b>Your life line</b><em>Seven-year chapters and the second act</em></span></summary><div class="in">
+    <p>Keyes suggests writing your life in seven-year chapters, since roughly every seven years our bodies change and we face new tasks. It can take weeks. Then draw a line showing the turning points, the people who mattered, and the times your goals shifted. Mark where you are now.</p>
+    <p>She puts it like a play. The first act set your strategy. It's one of your givens. The second act you can revise.</p>
+    <div id="lifeBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="prac"><summary><i class="lamp"></i><span><b>Practices for bringing it into the light</b><em>One small thing this week</em></span></summary><div class="in">
+    <p>Pick one practice and try it this week. Small and steady beats big and rare. Keyes adds: pick one path and stay with it long enough to work. If it truly doesn't help, stop on purpose rather than half-trying it.</p>
     <button class="btn" id="pracRand">Pick one for me</button>
     <div id="pracOut"></div>
     <div id="pracList"></div>
   </div></details>
 
-  <details class="acc"><summary>Early life messages</summary><div class="in">
-    <div class="care"><b>Before you open this:</b> this part talks about childhood and the messages children can absorb. It may stir up memories. It does not say what happened to you, and it does not diagnose anything. Take it slowly, or skip it.</div>
-    <button class="btn ghost" id="earlyOpen">I understand, show this part</button>
-    <div id="earlyWrap" class="hide">
-      <p>Riso and Hudson describe a lost childhood message for each type: something a child longed to hear and may not have heard enough. Many people find this theme in their story. Many do not. A type is not caused by any one event. Temperament, family, culture, and countless experiences all play a part.</p>
-      <div id="earlyBox"></div>
-      <div class="care">If this brings up pain from your past, you do not have to carry it alone. A licensed counselor can help, and so can a trusted pastor or friend. In crisis, call or text <b class="emnum">988</b>.</div>
-    </div>
+  <details class="acc station" data-st="stories"><summary><i class="lamp"></i><span><b>Three stories of change</b><em>Martha, Dante, and Max</em></span></summary><div class="in">
+    <div id="storyBox"></div>
   </div></details>
 
-  <details class="acc"><summary>When to slow down or get help</summary><div class="in">
+  <details class="acc station" data-st="journey"><summary><i class="lamp"></i><span><b>The journey map</b><em>Nine shadows and the strength each one becomes</em></span></summary><div class="in">
+    <p>Keyes uses the old names of the deadly sins for each type's shadow issue, then reframes them: not just moral failures, but mistakes in how we see and decide, which lead to more distorted seeing. The strength comes from wrestling with that specific shadow, not from avoiding it.</p>
+    <div id="journeyBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="integ"><summary><i class="lamp"></i><span><b>Integration</b><em>Reframing, laughter, and the person only you can be</em></span></summary><div class="in">
+    <div id="integBox"></div>
+  </div></details>
+
+  <details class="acc station" data-st="help"><summary><i class="lamp"></i><span><b>A guide, and when to get help</b><em>You don't walk this alone</em></span></summary><div class="in">
+    <p>Keyes notes that Eastern and Western traditions agree: at some point it helps to walk this path with a guide, as long as you know the limits of that relationship. We all need to be seen through another person's eyes. A spiritual director, a pastor, a counselor, or a small group can be the safe base that frees you to explore. Some people start alone in prayer. Others need a counselor or a spiritual discipline to find where to begin.</p>
+    <p>She also says it's easier to work within your own faith tradition, where the images and language already run deep. For us that is following Jesus, in Scripture, prayer, and the church.</p>
+    <h3>Slow down or get help when</h3>
     <ul>
       <li>Memories of abuse, violence, or trauma come up. Stop the exercise and talk with a licensed counselor.</li>
       <li>You feel flooded, numb, or unable to function for more than a day or two.</li>
       <li>Shame keeps growing, or you start treating yourself with contempt. Grace, not self-hatred, is the goal.</li>
       <li>You notice thoughts of harming yourself. Call or text <b class="emnum">988</b> now, or <b class="emnum">911</b> if you are in danger.</li>
     </ul>
-    <p>Shadow work does not have to feel any particular way. Some people feel relief, some feel unsettled, and some need a few days before they know what came up. You can pause at any point, for as long as you need.</p>
+    <p>Shadow work doesn't have to feel any particular way. Some people feel relief, some feel unsettled, and some need a few days before they know what came up. Keyes says new growth is always a little disturbing, and old pain can feel familiar enough to miss.</p>
   </div></details>
+
+  </div>
+  <div class="willnote end"><b>A prayer for the path</b><p class="prayer">Lord, You see what I can't. Shine Your light on what I've hidden, gently. Give me courage to look, grace to own what's mine, and patience to grow. Make me whole, not perfect. In Jesus' name, amen.</p></div>
   <div class="disc" data-disc="short"></div>
 </section>
 
@@ -812,10 +1065,10 @@ drew:"This app's main source. Basic fears and desires, the levels of health conc
 about:"Applies the nine types to relationships with spouses, family, friends, coworkers, and bosses. Palmer looks at each type on its own and then in pairs, showing how differences play out in real relationships.",
 authors:"Palmer studied with Claudio Naranjo in the 1970s and wrote The Enneagram in 1988. With psychiatrist David Daniels she built a training program in the narrative tradition, which teaches the types through people describing their own inner experience.",
 drew:"The second main source for the Relationships tool, especially the idea of looking at love and work separately."},
-{id:"keyes",access:"Read by Will.",title:"Emotions and the Enneagram: Working Through Your Shadow Life Script",author:"Margaret Frings Keyes",pub:"Molysdatur Publications, 1990; revised edition 1992",
-about:"Combines the Enneagram with Carl Jung's idea of the shadow, the parts of ourselves we reject or do not see. Keyes looks at how anxiety, anger, and depression show up in each type and how naming the shadow opens the way to growth.",
-authors:"Keyes was a Jungian analyst and therapist. She also wrote The Enneagram Relationship Workbook.",
-drew:"The heart of the Shadow work section and the Emotions by center view, reframed here in Christian language as self-examination."},
+{id:"keyes",access:"Read by Will. Will photographed every page for this app, and his underlines and margin notes are reflected in it.",title:"Emotions and the Enneagram: Working Through Your Shadow Life Script",author:"Margaret Frings Keyes",pub:"Molysdatur Publications, 1990; revised edition 1992",
+about:"Combines the Enneagram with Carl Jung's idea of the shadow. Keyes describes each type as a \"program\" with a two-word name, like Perfection with Resentment, and shows how anger, fear, and depression work in each one. She treats these hard feelings as signals that can lead out of the program. The book closes with a program of individual work: a family sculpture, letters, sub-personalities, self-observation, silence, and stories of change.",
+authors:"Keyes was a Jungian analyst and psychotherapist in California. She also wrote The Enneagram Relationship Workbook.",
+drew:"The backbone of the Shadow path. Her program names, gifts, shadow issues, defenses, life tasks, and ways to revise each program; the three stress reactions; hard feelings as signals; the five steps of taking back a projection; the opposite feeling underneath; four levels of conflict; the betrayal exercise; the family sculpture (as the family map); letters to the past; the inner meeting; self-observation and silence; the life line; the stories of Martha, Dante, and Max; and her chart of nine shadows and strengths. Also used in Learn, Relationships, Family, Leadership, Health, Faith, and Reflect. All of it is retold in Will's words. This app leaves out her clinical labels for each type, and it corrects one attribution: the prayer \"May My mercy overcome My wrath\" comes from the Talmud, not Hebrew Scripture."},
 {id:"zuercher",access:"Read by Will.",title:"Enneagram Companions: Growing in Relationships and Spiritual Direction",author:"Suzanne Zuercher, O.S.B.",pub:"Ave Maria Press, 1993",
 about:"Explores how the instincts, compulsions, and gifts of each type shape relationships, especially between a spiritual director and the person being guided. It follows her earlier book, Enneagram Spirituality: From Compulsion to Contemplation.",
 authors:"Zuercher was a Benedictine sister in Chicago and a licensed clinical psychologist who led Enneagram workshops and retreats.",
@@ -989,6 +1242,106 @@ RESEARCH.push(
 BOOKS.push({id:"hook",kind:"article",access:"Abstract and published summary consulted.",link:"https://pubmed.ncbi.nlm.nih.gov/33332604/",title:"The Enneagram: A Systematic Review of the Literature and Directions for Future Research",author:"Joshua N. Hook, Todd W. Hall, Don E. Davis, Daryl R. Van Tongeren, and Mackenzie Conner",pub:"Journal of Clinical Psychology 77, no. 4 (2021): 865-883",
 about:"The most complete review of Enneagram research so far, covering 104 independent samples. It found benefits for personal and spiritual growth and theory-consistent links with the Big Five, along with mixed reliability and validity evidence and open questions about wings and movement between types.",authors:"Psychologists at the University of North Texas, Biola University, Georgia State University, and Hope College.",drew:"The top of What research says."});
 
+/* ===== Keyes material (Emotions and the Enneagram, 1990/1992), paraphrased in Will's words ===== */
+const KY={
+1:{prog:"Perfection with Resentment",gift:"A clear picture of how things could be whole, balanced, and done well.",self:"I'm right. I work hard.",issue:"Wrath, held in as resentment",rejected:"Saying anger out loud, plainly and directly",comp:"Perfection",strength:"Forbearance and serenity",defense:"Reaction formation: doing the kind, proper thing in place of the angry thing I actually feel",talk:"Preaching and teaching",
+ preocc:["Strict inner standards, and trouble admitting wants that break them","Comparing myself to others and bracing for criticism","Worrying about making the wrong call","Letting anger out only at targets that seem legitimate","Spotting the error first. That can be a real skill, and sometimes a funny one","A pull between being rigid and being deeply sensitive"],
+ task:"Serenity in a body that trusts itself. As I stop projecting and tame the resentment, compassion becomes possible.",
+ msgs:["Don't be a child.","Work hard.","Be perfect."],strategy:"Learn the rules, master them, and do a good job, so I earn approval even when love feels out of reach. Keep a way to judge where everyone stands.",
+ dodge:["Doing the job over instead of saying I'm upset","Keeping a mental list of old frustrations","Getting busier and calling it responsibility","Correcting someone's tone instead of naming my hurt","Going tight in the jaw and shoulders and saying I'm fine"],
+ revise:["Find the anger hiding in ordinary days, and know I can feel it without acting hurtfully.","Ask what need the anger is covering.","Let some rules bend so I can trust myself and take initiative.","Let myself be a beginner. Stop grading every effort by the highest standard.","Leave room in the schedule so a playful side can show up.","Don't compare.","Notice when I say \"you can't just...\" instead of \"I.\" That is often an old voice talking."],
+ mature:"Awe, a longing for completion and harmony, and a deep awareness of God.",
+ hard:["Anger, held as resentment","Resentment blocks everything until it gets dealt with. The way through is to say the anger plainly and directly, then let it go."],
+ betray:"Resentment. I can't forget it, can't accept it, can't swallow it, and won't spit it out. \"I knew it.\"",
+ will:"Keyes says Ones learn to judge everything as right or wrong. In my copy I wrote \"responsible vs. irresponsible\" in the margin, because that is how it sounds in my head. The pan left on the stove isn't wrong. It just isn't done yet."},
+2:{prog:"Helpfulness with Manipulation",gift:"Warmth. Helping people feel at home.",self:"I'm helpful.",issue:"Pride",rejected:"My own needs",comp:"Service that slides into steering people",strength:"Humility: an honest, right-sized sense of my own worth",defense:"Repression: pushing my own needs and feelings out of awareness",talk:"Help and advice",
+ preocc:["Winning approval and avoiding rejection","Pride in how important I am to people","Leaning on, and becoming like, a strong person","Changing myself to fit what others need","Using empathy to make sure I'm loved"],
+ task:"Move from needing approval to knowing I have the strength to meet my own needs. It often comes after a loss, and the sadness that follows can bring a truer view of myself.",
+ msgs:["Take care of me.","Don't disagree.","Don't think for yourself.","You matter only in relation to me."],strategy:"Sense what the important person wants, then become it or provide it.",
+ dodge:["Expecting people to know what I need without asking","Feeling hurt and unnoticed instead of making a direct request","Trading my real feelings for ones that get attention","Staying busy helping so I don't feel my own need","Swinging between feeling indispensable and feeling worthless"],
+ revise:["Do some things on my own, and take time alone.","Notice when a real feeling gets traded for one that wins attention.","Ask directly for what I need.","Get what I want without helpfulness or helplessness as the price.","Find a real sense of worth, without swinging between big and small.","Find a group where I can name my experience out loud."],
+ mature:"Attention to each person's own rhythm, empathy that calms conflict, and partnership instead of control.",
+ hard:["A low, sunk feeling, often after a loss","When a relationship is lost and serving stops making sense, my own needs finally come first. That opening is the path."],
+ betray:"Manipulation. Stirred-up hurt, and a picture of myself as the victim."},
+3:{prog:"Achievement with Emphasis on Image",gift:"Getting things done.",self:"I'm successful.",issue:"Deceit, mostly self-deceit: wanting to look good more than to be good",rejected:"Failure",comp:"Efficiency",strength:"Truth and hope",defense:"Identification: becoming the role",talk:"Self-promotion",
+ preocc:["Who I am gets tied to winning","Believing I'm loved for what I produce, not who I am","Losing touch with my feelings","Constantly adjusting my image","Putting the role or the job ahead of family","Locking onto one goal at a time"],
+ task:"Stop measuring my worth by performance. Often only a real failure slows me down enough to ask what I'm doing and why. Hope grows as I practice telling the truth.",
+ msgs:["Be a winner.","Don't feel.","Please me.","Try harder."],strategy:"Find what earns the widest approval and build an image around it. Nothing is ever quite enough.",
+ dodge:["Telling people what I've done since the failure","Staying in constant motion","Reading the room before checking my own heart","Turning a feeling into a task","Polishing the story so it sounds better than it felt"],
+ revise:["Slow down and ask: who am I trying to please, and why?","Ask what I want, apart from what is popular.","Notice when I slip away from a feeling.","Keep someone close who tells me the truth and asks for mine. A spouse is often that person.","Find goals that aren't about winning.","Stop the nonstop activity long enough to listen to my body."],
+ mature:"Real accomplishment that comes out of who I am, and hope that helps others grow.",
+ hard:["Failure, and the sunk feeling after it","A real failure may be the only thing that interrupts the race. If I can see its value, it opens the door."],
+ betray:"Cynicism. I decide the person or the cause never mattered, and I deny my own sadness."},
+4:{prog:"Excellence with Moody Nostalgia",gift:"Creating beauty, and meeting other people in their pain.",self:"I'm unique. I hold to a standard of excellence.",issue:"Envy",rejected:"The ordinary and everyday",comp:"High standards, with contempt for what falls short",strength:"Contentment",defense:"Introjection, and turning pain into art",talk:"Sad stories",
+ preocc:["Drawn to what is distant or out of reach","Attached to melancholy; impatient with flat, ordinary feelings","Taste and quality prop up my sense of worth","Seeing the flaws in what I have and the beauty in what is missing","Strong, steady support for others in a crisis"],
+ task:"A sense of now, contentment, and balance. Under the creative longing is grief that needs to be finished.",
+ msgs:["Don't count on me being here.","Don't get close.","Feel my sadness, not yours."],strategy:"Avoid the crushing pain of real loss by never fully investing in what I have now. Fill life with imagination and meaning instead.",
+ dodge:["The \"if only\" loop","Pulling away before people can leave","Rehearsing how I'll come across","Sabotaging something right before it's finished","Comparing myself to people who seem natural and at ease"],
+ revise:["Risk caring and getting attached.","Come into the present.","Stop escaping into an ideal picture when real life is flawed.","Notice self-sabotage when it starts.","Trade envious comparison for my own needs and one concrete step.","See the good and the hard in the same moment. That is where contentment lives."],
+ mature:"Compassion, and sensitivity to hurts other people miss.",
+ hard:["Melancholy and depression","Melancholy is a bittersweet loop that can feel safer than grief. When the special image breaks, real sadness can reach older grief that never got finished, and finishing it is the way out."],
+ betray:"Vindictiveness and self-pity. I replay the story again and again."},
+5:{prog:"Knowledge with Withdrawal",gift:"Knowing what is really so.",self:"I'm perceptive.",issue:"Avarice: holding on to my time, energy, and self",rejected:"Meaninglessness and emptiness",comp:"Knowledge",strength:"Detachment: real letting go, not hiding",defense:"Isolation: keeping feelings in separate boxes",talk:"Long explanations",
+ preocc:["Privacy","Shrinking my needs so I don't get pulled in","Scheduling feelings into time blocks","Analysis standing in for feeling","Mistaking pulling away from pain for spiritual peace","Watching from outside instead of taking part"],
+ task:"Step out of the observer's seat and into action. Take in exactly what I need, and let the rest go.",
+ msgs:["Don't get close.","Don't belong."],strategy:"Lie low, blend in, and need as little as possible, then follow my interests undisturbed.",
+ dodge:["Answering \"what do you feel?\" with what I think","Gathering more information to put off acting","Preparing endlessly","Giving people what they want so they'll leave me alone","Feeling it later, alone, instead of in the room"],
+ revise:["Go public: share myself and what I only half know.","Move toward the danger I'm avoiding.","Notice when collecting facts is a way of putting off action.","Bring feelings into the present moment.","Take what I need before I withdraw.","Hold opposite feelings inside instead of putting one on an outside enemy."],
+ mature:"Clear seeing, shared freely and warmly.",
+ hard:["Fear of emptiness","When knowledge runs out, the empty place feels terrifying. Only the courage to step into it finds that the empty place can be fertile."],
+ betray:"Withdrawal. I pull back, invest less, and deny there's a problem."},
+6:{prog:"Security with Fear and Doubt",gift:"Care and concern for the group.",self:"I'm loyal. I'm careful.",issue:"Cowardice, or the reckless opposite that charges straight at the fear",rejected:"Originality: trusting my own view",comp:"Security",strength:"Courage and faith",defense:"Projection: sensing my own fear or anger as if it comes from others",talk:"What the group thinks",
+ preocc:["On alert for danger","Trouble with authority: give in or rebel","Siding with the underdog","Thinking in place of doing","Forgetting my successes and pleasures","Suspicious of motives, full of doubt","Afraid my own negative reactions will erupt"],
+ task:"Faith that nothing outside can harm who I am at the core. Trust and courage.",
+ msgs:["Don't do it.","Be careful.","Don't succeed, and don't outshine your parents.","Don't be important.","If you don't watch out, it will get you."],strategy:"Scan for every threat and avoid it, or meet the danger head-on.",
+ dodge:["Putting things off because of doubt","Asking one more person before deciding","Pulling back right before success","Struggling to believe someone's love","Swinging between trusting authority and attacking it"],
+ revise:["Sort imagined fears from real ones.","If I charge at fear, honor that it once kept me safe, and see the new options I have now.","Learn to recognize anger and use it well.","Move from head to body. Action and exercise help.","Celebrate my skills and wins, and keep an ally close.","Speak the truth and act on my own insight, even if I risk looking foolish."],
+ mature:"Alertness that notices what others miss, with much to share and teach.",
+ hard:["Fear","Anything that sets me apart can feel like it makes me a target. Speaking the truth, acting on my own insight, and risking mistakes is the way I find myself."],
+ betray:"Self-blame or suspicion. I avoid every risk and demand loyalty."},
+7:{prog:"Easy Optimism with Uneasy Activity",gift:"Making things happen, and bringing joy.",self:"I'm fun. I see the bright side.",issue:"Gluttony: a hunger for more experiences and more things",rejected:"Pain",comp:"Easy optimism",strength:"Temperance: level-headed moderation",defense:"Rationalization: explaining away what hurts",talk:"Stories and anecdotes",
+ preocc:["Staying high and busy","Planning and talking instead of real contact","Charm as the first defense","A back door in every commitment. The same habit is a gift for bringing opposing ideas together","Feeling superior and inferior by turns"],
+ task:"Proportion and balance, anchored in now. Pain can become a steady point to focus on.",
+ msgs:["Don't grow up.","Amuse me.","Don't be you.","Hurry up."],strategy:"Keep moving so nothing can catch me. Have so many interests that no single loss can crush me, and stay too absorbed to feel the hard things.",
+ dodge:["Changing the subject","Overscheduling","Juggling too many projects","Dropping the work as soon as I feel a little better","Getting bored when a hard feeling needs to come out","Joking about the problem"],
+ revise:["Face the hunger for more. Often it is unmet hunger for love.","Stay with a painful issue long enough to see it clearly.","Notice each escape as it happens.","Do the hard task before planning the fun one."],
+ mature:"Playfulness that lifts a whole group, joined to real depth.",
+ hard:["Fear, and the pain under it","Distractions stop only when serious pain comes in. Pain focuses attention. Facing what I fear is part of the price of healing."],
+ betray:"Rationalization. After idealizing someone, I suddenly see only their faults."},
+8:{prog:"Self-defined Justice with Arrogance",gift:"Protecting the underdog.",self:"I can do it. I'm strong.",issue:"Lust: excess, and treating people as objects",rejected:"Weakness",comp:"Justice on my own terms",strength:"Trust, and a kind of innocence",defense:"Denial",talk:"Commands",
+ preocc:["Controlling impulses and aggression","Swinging between strict and indulgent","Controlling space, things, and people with influence","Too much, too loud","All-or-nothing thinking, with little room for other views","A real passion for justice and protecting others"],
+ task:"Truth and justice in each moment. Accepting my own weakness is what makes wholeness possible.",
+ msgs:["Don't be you.","Don't feel what you feel."],strategy:"Take control and stay on top. Define the game instead of being defined by it. Deny my own vulnerability.",
+ dodge:["Turning hurt into anger","Making adversaries without noticing","Turning up the intensity when a smaller want would do","Forgetting yesterday's insight","Refusing help even when it costs more"],
+ revise:["Notice how hard it is to tolerate feeling vulnerable.","Allow a wider range of feelings.","Move from dominating to partnering.","Keep someone close who is steady, meets me on my ground, and doesn't back down.","Repeat insights so denial doesn't erase them."],
+ mature:"Compassionate strength that accepts weakness as part of being human.",
+ hard:["Anger","Anger gives power for justice. The trouble is justice on my own terms. Only by knowing my own weakness can I aim anger well."],
+ betray:"Revenge. An eye for an eye. It settles the score but doesn't change me."},
+9:{prog:"Non-aggression with Indolence and Indecision",gift:"Peaceful awareness. Seeing every side.",self:"I'm easygoing.",issue:"Laziness of the self: forgetting my own priorities",rejected:"Conflict",comp:"Indecision and inaction",strength:"Action, and love",defense:"Numbing out: turning down the volume on what I feel",talk:"Long, winding stories",
+ preocc:["Swaying between belief and doubt","Swapping real needs for substitutes like food, routine, or information","Trouble saying no","Holding in energy and anger","Stubbornness and quiet resistance","Supporting other people's views more easily than holding my own"],
+ task:"Love guided by the strength to act fittingly in any situation, including conflict.",
+ msgs:["Don't.","Don't bother me.","You don't matter."],strategy:"Go along with others to keep whatever love is available. Let nothing stand out as more important than anything else.",
+ dodge:["Buying time when confronted","Rehearsing my answer inside instead of saying it","Drifting like a radio between stations","Saying the issue doesn't matter","Lots of activity with little purpose","Treating a plan as if the task is done"],
+ revise:["Expect anger and sadness to surface when the busywork stops.","Bring the anger out. It is the energy for change.","Name the pattern plainly: \"going stubborn,\" \"withholding.\"","Ask for full credit, and notice when I'm overlooked.","Ask about follow-through, not just the plan.","Accept steady support and challenge from people who clearly care."],
+ mature:"Seeing how everything connects, and moving with compassion to do what is needed.",
+ hard:["Anger that stays buried","Because I see every side, nothing seems worth getting angry about. Focusing that anger gives me the energy for a life with more meaning."],
+ betray:"Self-betrayal. I let new tenderness wither and decide I got what I deserved."}};
+/* Chart on p.132 uses slightly different program names for some types */
+const KYALT={2:"Service with Manipulation",3:"Efficiency with Emphasis on Image",4:"Excellence with Melancholic Nostalgia",5:"Knowledge with Withdrawal and Stinginess",7:"Easy Idealism with Multiple Plans and Options",8:"Self-defined Justice with Vengeance"};
+const KYSIN={1:["Wrath","forbearance, serenity"],2:["Pride","humility"],3:["Deceit","truth, hope"],4:["Envy","contentment"],5:["Avarice","detachment"],6:["Cowardice","courage, faith"],7:["Gluttony","temperance"],8:["Lust","innocence"],9:["Indolence","action, love"]};
+const KYGROUP=[
+ {k:"anger",name:"Anger: fight",types:[8,9,1],how:{8:"says it openly",9:"resists quietly and goes stubborn",1:"holds it in as resentment"},note:"Anger is energy to change what can't be tolerated. The work is learning to use it well."},
+ {k:"fear",name:"Fear: flight",types:[5,6,7],how:{5:"withdraws and goes quiet",6:"goes on high alert, then runs or charges at it",7:"distracts with plans and fun"},note:"Some fear is useful. It prepares us for change. The work is staying with fear long enough to move through it."},
+ {k:"sub",name:"Pushing down: submit",types:[2,3,4],how:{2:"focuses on other people's feelings",3:"focuses on approval and the next task",4:"moves into imagination and longing"},note:"These types push fear and anger down and turn toward others or the inner world. A low, depressed feeling shows up only when stress gets heavy. That low feeling can be the first step out."}];
+const CARREACT=[["I was furious and ready to have words with the other driver.","anger"],["My heart pounded. I felt shaky and scared for a while.","fear"],["I went quiet, blamed myself, and felt low the rest of the day.","sub"],["I was shaken, saw we both had a part in it, and took a minute before the next thing.","bal"]];
+const DANTE={love:[["Love bent toward self",[2,4,1],"Pride, envy, and wrath turn into humility, contentment, and forbearance."],["Love that's too small",[9],"Sloth is love that won't spend itself. It turns into action."],["Love that grabs",[5,7,8],"Avarice, gluttony, and lust hold on too tightly. They turn into detachment, temperance, and innocence."],["Love that's already brave",[6],"Keyes says the Six's fear has already been turned into the courage it takes to make the journey at all."]]};
+const OPP=[["Love","Anger or hurt"],["Anger","Fear"],["Control","Wanting to let go"],["Self-righteousness","Guilt"],["Feeling small","Feeling grand"],["\"Leave me alone\"","\"Please don't go\""],["\"Everything's fine\"","\"Something is not okay\""],["Pain","Relief or pleasure"],["Grief","Anger, even irritation, at the loss"]];
+const PROJ=[["1. I'm sure","I believe what I believe. They are the problem.","Who is the person? What do you see in them?"],["2. Doubt (and pushing it away)","Something doesn't fit, so I get louder and more certain. Keyes calls this \"louder and wronger.\"","Does everyone see this person the way you do? Do you always see this kind of person the same way?"],["3. Recognition","The small, embarrassed moment: how did I miss this?","Where does the same trait live in you, even a little?"],["4. Empathy","I can see it from their side.","What might they be afraid of, or needing, or carrying?"],["5. Owning it","I take the feeling back as mine. I can hold two feelings at once, like love and anger.","What is the feeling you're taking back? What will you do with it now?"]];
+const CONFLICT=[["Inside me","A blow to my self-esteem. I deny it, explain it away, put it on someone else, or take it out elsewhere.","Don't defend. Look at it from another angle. Take in the information."],["Between two people","Fight, flight, or give in.","Step into their view. Include the opposite feeling. Notice what's being left out."],["In a group","Find a scapegoat, or everyone goes along.","Ask who benefits. Treat doubt as useful."],["Between groups","Us versus them.","Look for common ground and give and take. Notice what isn't happening."]];
+const PARTS=[["The Critic","Keeps standards high and points out what's wrong",1],["The Helper","Notices needs and steps in",2],["The Achiever","Gets it done and keeps the image sharp",3],["The Artist","Feels deeply and longs for what's missing",4],["The Observer","Steps back, studies, conserves energy",5],["The Watchman","Scans for danger and tests trust",6],["The Planner","Keeps options open and the mood up",7],["The Boss","Takes charge and protects",8],["The Peacekeeper","Smooths things over and goes along",9]];
+const MEETQ=["What job do you do in the way I'm living my life?","What do you need?","What do you enjoy, and how often do you get to do it?","What price do you fear if I change?"];
+const TALKTOPIC={1:"how resentment shows up for me",2:"avoiding my own needs",3:"how I tie my worth to performance",4:"envy and the pull of what's missing",5:"how I hold back time and energy",6:"how fear and doubt run my choices",7:"how I escape pain",8:"how I handle feeling weak",9:"how I forget my own priorities"};
+
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -1040,7 +1393,7 @@ const stOf=n=>Object.keys(STANCE).find(k=>STANCE[k].ns.includes(n));
 function arrowsText(t){return`Riso and Hudson describe a possible growth direction toward ${t.g}, where someone with this pattern may become more ${t.gq}, and a possible stress direction toward ${t.x}, where they may become ${t.sq}. Other teachers describe the lines differently, and researchers are just beginning to study them.`}
 function profile(t,full){
   let h=`<dl><dt>Also called in books</dt><dd>${t.also}</dd><dt>Center</dt><dd>${t.c}</dd><dt>Core desire</dt><dd>${t.desire}</dd><dt>Core fear</dt><dd>${t.fear}</dd>
-  <dt>Passion (root struggle) and virtue</dt><dd>${t.sin}.${TRAD[t.n].toLowerCase()!==t.sin.split(' (')[0].toLowerCase()?` Traditional name: ${TRAD[t.n].toLowerCase()}; this app uses ${t.sin.split(' (')[0].toLowerCase()} (see Learn, Passions and virtues).`:''} Grows toward ${t.virtue.toLowerCase()}.</dd><dt>Strengths</dt><dd>${t.strengths}</dd><dt>Watch for</dt><dd>${t.watch}</dd>
+  <dt>Keyes's name for this pattern</dt><dd>${KY[t.n].prog}. Shadow issue: ${KY[t.n].issue.toLowerCase()}. The strength it needs: ${KY[t.n].strength.toLowerCase()}. See the Shadow path for more.</dd><dt>Passion (root struggle) and virtue</dt><dd>${t.sin}.${TRAD[t.n].toLowerCase()!==t.sin.split(' (')[0].toLowerCase()?` Traditional name: ${TRAD[t.n].toLowerCase()}; this app uses ${t.sin.split(' (')[0].toLowerCase()} (see Learn, Passions and virtues).`:''} Grows toward ${t.virtue.toLowerCase()}.</dd><dt>Strengths</dt><dd>${t.strengths}</dd><dt>Watch for</dt><dd>${t.watch}</dd>
   <dt>Growth practice</dt><dd>${t.growth}</dd><dt>As a leader</dt><dd>${LEAD[t.n]}</dd><dt>In church life</dt><dd>${CHURCH[t.n]}</dd><dt>A defense pattern teachers link to this type</dt><dd>${DEF[t.n][0]}: ${DEF[t.n][1]}</dd><dt>Stance and repressed center</dt><dd>${stOf(t.n)} stance (how this type tends to move toward the world). May pay less attention to ${STANCE[stOf(t.n)].rep.toLowerCase()}.</dd><dt>Arrows (one school's model)</dt><dd>${arrowsText(t)}</dd><dt>Wings (the neighboring types)</dt><dd>${t.n}w${nb(t.n)[0]}: ${WINGS[t.n+'w'+nb(t.n)[0]]}<br>${t.n}w${nb(t.n)[1]}: ${WINGS[t.n+'w'+nb(t.n)[1]]}</dd></dl>`;
   if(full)h+=faith(t);
   return h;
@@ -1372,14 +1725,14 @@ function resCard(r){return`<div class="card"><b>${r[0]}</b> <span class="tag">${
 function drawRes(){$('resBox').innerHTML='<h3>Studies that measured something</h3>'+RESEARCH.filter(r=>r[4]==='studies').map(resCard).join('')+'<h3>Proposals, commentary, and teaching notes</h3><p class="small">These offer ideas or describe classroom use. They did not test the Enneagram.</p>'+RESEARCH.filter(r=>r[4]==='proposals').map(resCard).join('')}
 
 /* ---------- shadow work ---------- */
-mountSym($('shadowHeroSym'),{hero:true,id:'sh',label:'Enneagram symbol with light tracing its lines'});
+
 let shInit=false,mirrorSel=[],emoC='Gut';
 function shT(){const n=+$('shType').value;return n?T[n-1]:null}
 function drawShadowAll(){
   if(shPreset){$('shType').value=shPreset.n;$('shTypeNote').textContent=SRC[shPreset.src]||SRC.profile;shPreset=null;shInit=true}
   else if(!shInit){shInit=true;const g=suggested();$('shType').value=g||0;$('shTypeNote').textContent=g?SRC.quiz:SRC.none}
   if(shT())$('sa').value=shT().n;
-  drawMap();drawImg();drawMirror();drawDef();drawEx();drawEmo();drawStress();drawSP();drawPrac();drawEarly2();
+  drawMap();drawImg();drawMirror();drawDef();drawEx();drawEmo();drawStress();drawSP();drawPrac();drawEarly2();drawShadow2();
 }
 function drawMap(){const t=shT();if(!t){$('mapBox').innerHTML='<p class="small">Pick a type at the top of this section to see its shadow map.</p>';return}const d=SHD[t.n],st=stOf(t.n);
   $('mapBox').innerHTML=`<h3 style="margin-top:6px">${t.n}. ${t.name}</h3>
@@ -1485,9 +1838,9 @@ function drawEarly2(){const t=shT();if(!t){$('earlyBox').innerHTML='<p class="sm
 $('shType').onchange=()=>{$('shTypeNote').textContent=+$('shType').value?SRC.chosen:SRC.none;drawShadowAll()};$('sa').onchange=drawSP;$('sb').onchange=drawSP;
 
 function alertMsg(id,t){const e=$(id);if(e)e.textContent=t}
-const DATAKEYS=[['ej_draft','Quiz in progress',()=>D.ans.some(a=>a!==null)?'1 quiz in progress':'None'],['ej_hist','Quiz results',()=>H.length+' of 40'],['ej_journal','Journal entries',()=>J.length+''],['ej_examen','Shadow check-ins',()=>EX.length+' (up to 300 kept)'],['ej_team','Team map members',()=>tm.length+'']];
+const DATAKEYS=[['ej_draft','Quiz in progress',()=>D.ans.some(a=>a!==null)?'1 quiz in progress':'None'],['ej_hist','Quiz results',()=>H.length+' of 40'],['ej_journal','Journal entries',()=>J.length+''],['ej_examen','Shadow check-ins',()=>EX.length+' (up to 300 kept)'],['ej_shlit','Shadow path lamps lit',()=>LIT.length+''],['ej_team','Team map members',()=>tm.length+'']];
 function storageOK(){try{localStorage.setItem('ej_test','1');const ok=localStorage.getItem('ej_test')==='1';localStorage.removeItem('ej_test');return ok}catch(e){return false}}
-function clearMem(k){if(k==='ej_draft'){cancelPending();D=fresh();pending=null}if(k==='ej_hist'){H=[];viewId=null;resView=null}if(k==='ej_journal'){J=[];if($('jText'))$('jText').value='';if($('imgText'))$('imgText').value=''}if(k==='ej_examen'){EX=[];ex=exBlank()}if(k==='ej_team')tm=[]}
+function clearMem(k){if(k==='ej_draft'){cancelPending();D=fresh();pending=null}if(k==='ej_hist'){H=[];viewId=null;resView=null}if(k==='ej_journal'){J=[];if($('jText'))$('jText').value='';if($('imgText'))$('imgText').value=''}if(k==='ej_examen'){EX=[];ex=exBlank()}if(k==='ej_team')tm=[];if(k==='ej_shlit'){LIT=[];drawLit()}}
 function drawData(msg){$('dataBox').innerHTML=`${storageOK()?'':'<div class="care">This browser is not accepting saved data right now, so nothing new can be saved.</div>'}<div class="card">${DATAKEYS.map(([k,l,f])=>`<div class="sr" style="grid-template-columns:minmax(0,1fr) auto auto"><span>${l}</span><b>${f()}</b><button class="btn warn sm" data-dk="${k}" aria-label="Delete ${l.toLowerCase()}">Delete</button></div>`).join('')}
   <p class="small" id="dataMsg" role="status">${msg||''}</p><div class="row"><button class="btn warn" id="dataAll">Delete everything</button></div><div class="row hide" id="dataConf"><span id="dataQ"></span><button class="btn warn sm" id="dataYes">Delete</button><button class="btn ghost sm" id="dataNo">Cancel</button></div></div>`;
   let target=null;const ask=(k,q)=>{target=k;$('dataQ').textContent=q;$('dataConf').classList.remove('hide');$('dataYes').focus()};
@@ -1510,11 +1863,190 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 /* ---------- routing ---------- */
 const VIEWS=['try','home','test','results','history','learn','pairs','family','reflect','books','care','shadow','god','faith','team','health','research'];
 function show(v){if(!VIEWS.includes(v))v='home';
-  document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('on',s.id===v));$('menu').open=false;
+  document.querySelectorAll('section.view').forEach(s=>s.classList.toggle('on',s.id===v));document.body.classList.toggle('night',v==='shadow');$('menu').open=false;
   if(v==='home')startSub();if(v==='try')drawTry();if(v==='care')drawData();if(v==='test')drawQuiz();if(v==='results')drawResults();if(v==='history')drawHistory();
   if(v==='learn'){drawTypes();drawCenter();drawWing();drawArrow();drawLvl();drawInst();drawStance()}
   if(v==='shadow')drawShadowAll();if(v==='god')drawGod();if(v==='faith')drawFaith();if(v==='team'){drawTeam();drawLT()}if(v==='health')drawHealth();if(v==='research')drawRes();if(v==='pairs')drawPairs();if(v==='family')drawFam();if(v==='reflect'){drawRef();drawJ()}
   scrollTo(0,0);if(navByUser){const h=document.querySelector('section.view.on h2, section.view.on h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}}navByUser=true}
+
+/* ===== Shadow path v3 (lantern path, Keyes material) ===== */
+let LIT=store.get('ej_shlit',[]);if(!Array.isArray(LIT))LIT=[];
+const ST_ALL=[...document.querySelectorAll('#shadow .station')];
+function drawLit(){const n=ST_ALL.length,k=ST_ALL.filter(s=>LIT.includes(s.dataset.st)).length;
+  ST_ALL.forEach(s=>s.classList.toggle('on',LIT.includes(s.dataset.st)));
+  $('litBar').innerHTML=`<div class="flames" aria-hidden="true">${ST_ALL.map(s=>`<i class="${LIT.includes(s.dataset.st)?'on':''}"></i>`).join('')}</div><span>${k} of ${n} lamps lit</span>${k?'<button class="btn sm ghost" id="litReset">Start the path over</button>':''}`;
+  if($('litReset'))$('litReset').onclick=()=>{LIT=[];store.set('ej_shlit',LIT);drawLit()}}
+ST_ALL.forEach(s=>s.addEventListener('toggle',()=>{if(s.open&&!LIT.includes(s.dataset.st)){LIT.push(s.dataset.st);store.set('ej_shlit',LIT);drawLit()}}));
+function saveJ(prefix,text,msgId){const t=(text||'').trim();if(!t){$(msgId).textContent='Write something first.';return false}J.unshift({id:Date.now(),d:new Date().toISOString(),t:(prefix+t).slice(0,5000)});if(!store.set('ej_journal',J)){J.shift();$(msgId).textContent="Couldn't save in this browser. Your words are still on screen. Copy them somewhere safe.";return false}$(msgId).textContent='Saved to your journal in Reflect and pray.';return true}
+const TIMERS={};
+function timer(boxId,secs,label){const b=$(boxId);clearInterval(TIMERS[boxId]);let left=secs,iv=null;const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+  const paint=()=>{b.innerHTML=`<div class="timer"><b>${fmt(left)}</b><span>${label}</span><button class="btn sm" data-tm="go">${iv?'Pause':'Start'}</button><button class="btn sm ghost" data-tm="reset">Reset</button></div>`;
+    b.querySelector('[data-tm=go]').onclick=()=>{if(iv){clearInterval(iv);iv=null}else{iv=TIMERS[boxId]=setInterval(()=>{left--;if(left<=0){clearInterval(iv);iv=null;left=0;paint();b.querySelector('span').textContent='Time. Take a breath.';return}b.querySelector('b').textContent=fmt(left)},1000)}paint()};
+    b.querySelector('[data-tm=reset]').onclick=()=>{clearInterval(iv);iv=null;left=secs;paint()}};paint()}
+function lantern(){const sv=`<svg viewBox="0 0 200 260" class="lsvg"><defs><radialGradient id="lg" cx="50%" cy="58%" r="55%"><stop offset="0" stop-color="#fff6d8"/><stop offset=".35" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient></defs>
+  <circle class="halo" cx="100" cy="150" r="96" fill="url(#lg)"/>
+  <path d="M100 6v22" stroke="#d9b56a" stroke-width="3"/><circle cx="100" cy="34" r="9" fill="none" stroke="#d9b56a" stroke-width="3"/>
+  <path d="M66 54h68l-8 16H74z" fill="#2a2216" stroke="#d9b56a" stroke-width="2.5"/>
+  <path d="M74 70h52l10 130H64z" fill="rgba(255,226,150,.10)" stroke="#d9b56a" stroke-width="2.5"/>
+  <g transform="translate(70 104) scale(.2)" fill="none" stroke="rgba(255,240,200,.55)" stroke-width="7"><path d="${CIRC}"/><path d="${pathOf([3,6,9])}"/><path d="${pathOf([1,4,2,8,5,7])}"/></g>
+  <path class="flame" d="M100 128c10 14 14 24 14 32a14 14 0 0 1-28 0c0-8 4-18 14-32z" fill="#ffd27a"/><path class="flame2" d="M100 146c5 7 7 12 7 16a7 7 0 0 1-14 0c0-4 2-9 7-16z" fill="#fff6d8"/>
+  <path d="M58 200h84l-6 14H64z" fill="#2a2216" stroke="#d9b56a" stroke-width="2.5"/></svg>`;$('lanternArt').innerHTML=sv}
+lantern();
+/* first reaction */
+let carSel=null;
+function drawCar(){$('carOpts').innerHTML=CARREACT.map((c,i)=>`<button class="${carSel===i?'sel':''}" data-car="${i}">${c[0]}</button>`).join('');
+  $('carOpts').querySelectorAll('[data-car]').forEach(b=>b.onclick=()=>{carSel=+b.dataset.car;drawCar()});
+  if(carSel===null){$('carBox').innerHTML='';return}const k=CARREACT[carSel][1];
+  if(k==='bal'){$('carBox').innerHTML=`<div class="glow"><p>That's the response Keyes holds up as the goal: shaken, aware that both people had a part, and able to pause before moving on. Most of us get there some days and not others. Look at the three groups below and ask which one you fall into on a harder day.</p></div>`;return}
+  const g=KYGROUP.find(x=>x.k===k);$('carBox').innerHTML=`<div class="glow"><p>That sounds like the <b>${g.name.toLowerCase()}</b> group: types ${g.types.join(', ')}. ${g.note}</p><p class="small">One reaction doesn't make you a type. It's one clue to hold next to the others.</p></div>`}
+function drawGroups(){const t=shT();$('groupBox').innerHTML=KYGROUP.map(g=>`<div class="grpcard ${t&&g.types.includes(t.n)?'mine':''}"><b>${g.name}</b><ul>${g.types.map(n=>`<li class="tc${n}"><span class="dot"></span>${n} ${short(n)}: ${g.how[n]}</li>`).join('')}</ul><p class="small">${g.note}</p></div>`).join('')}
+/* profile */
+function drawKy(){const t=shT();if(!t){$('kyBox').innerHTML='<p class="small">Pick a type at the top of this path to see its profile.</p>';return}const k=KY[t.n];
+  $('kyBox').innerHTML=`<div class="kycard tc${t.n}"><div class="kyhead"><span class="kn">${t.n}</span><div><small>Keyes calls this program</small><b>${k.prog}</b>${KYALT[t.n]?`<small>Her chart also calls it "${KYALT[t.n]}."</small>`:''}</div></div>
+  <div class="kygrid">
+   <div><b>The gift</b>${k.gift}</div><div><b>How I'd describe myself</b>"${k.self}"</div>
+   <div class="dark"><b>The shadow issue</b>${k.issue}</div><div class="dark"><b>What the program rejects</b>${k.rejected}</div>
+   <div><b>The compulsion</b>${k.comp}</div><div class="gold"><b>The strength I need</b>${k.strength}</div>
+   <div><b>Favorite defense</b>${k.defense}</div><div><b>How I tend to talk</b>${k.talk}</div></div>
+  <h4>What tends to occupy me</h4><ul>${k.preocc.map(p=>`<li>${p}</li>`).join('')}</ul>
+  <h4>The life task</h4><p>${k.task}</p>
+  <h4>Ways to revise the program</h4><ol>${k.revise.map(p=>`<li>${p}</li>`).join('')}</ol>
+  <h4>When the program is outgrown</h4><p>${k.mature}</p>
+  ${k.will?`<div class="willnote in"><b>Will's note</b><p>${k.will}</p></div>`:''}
+  <p class="small">Paraphrased from Margaret Frings Keyes, <i>Emotions and the Enneagram</i>. A pattern to explore, not a verdict. Keyes's book also lists a clinical label for each type; this app leaves those out because it isn't diagnostic.</p></div>`}
+/* they -> I */
+let theyOrder=null,theySel=null;
+function drawTheyI(){if(!theyOrder){theyOrder=[1,2,3,4,5,6,7,8,9].sort(()=>Math.random()-.5)}
+  $('theyOpts').innerHTML=theyOrder.map(n=>`<button class="${theySel===n?'sel':''}" data-they="${n}">"${KY[n].self}" ${KY[n].preocc[0].toLowerCase()}.</button>`).join('');
+  $('theyOpts').querySelectorAll('[data-they]').forEach(b=>b.onclick=()=>{theySel=+b.dataset.they;drawTheyI()});
+  if(!theySel){$('theyBox').innerHTML='';return}const k=KY[theySel];
+  $('theyBox').innerHTML=`<div class="glow"><p>That one belongs to Keyes's <b>${k.prog}</b> program, type ${theySel}. Now read its life task out loud, with "I":</p><p class="big2">"${k.task}"</p><p>Does it sting a little? That's useful information, not a verdict.</p><div class="row"><button class="btn sm ghost" id="theyTry">Open type ${theySel} on this path</button></div></div>`;
+  $('theyTry').onclick=()=>{$('shType').value=theySel;$('shTypeNote').textContent=SRC.chosen;drawShadowAll()}}
+/* projection steps */
+const projAns=['','','','',''];
+function drawProj(){$('projBox').innerHTML=`<div class="steps5">${PROJ.map((p,i)=>`<div class="pstep"><b>${p[0]}</b><p>${p[1]}</p><label for="pj${i}">${p[2]}</label><textarea id="pj${i}" rows="2">${esc(projAns[i])}</textarea></div>`).join('')}</div>
+  <div class="row"><button class="btn" id="projSave">Save to journal</button><span class="small" id="projMsg"></span></div>`;
+  PROJ.forEach((p,i)=>$('pj'+i).oninput=e=>projAns[i]=e.target.value);
+  $('projSave').onclick=()=>saveJ('Taking back a projection:\n',PROJ.map((p,i)=>projAns[i].trim()?p[0]+': '+projAns[i].trim():'').filter(Boolean).join('\n'),'projMsg')}
+/* opposites */
+let oppSel=null;
+function drawOpp(){$('oppChips').innerHTML=OPP.map((o,i)=>`<button class="chip ${oppSel===i?'on':''}" data-op="${i}">${o[0]}</button>`).join('');
+  $('oppChips').querySelectorAll('[data-op]').forEach(b=>b.onclick=()=>{oppSel=+b.dataset.op;drawOpp()});
+  if(oppSel===null){$('oppBox').innerHTML='';return}const o=OPP[oppSel];
+  $('oppBox').innerHTML=`<div class="glow"><div class="opppair"><span>${o[0]}</span><i>and underneath, maybe</i><span>${o[1]}</span></div><ul><li>If the opposite feeling is there too, what would it want to say?</li><li>What isn't being said right now? What isn't being done?</li><li>If the other person described this, what would they say about me?</li></ul><p class="small">Keyes notes that each program carries its own built-in opposite. Perfection travels with resentment. Helpfulness travels with ignoring my own needs.</p></div>`}
+/* hard feelings */
+function drawHard(){const t=shT();const one=n=>{const k=KY[n];return`<div class="hardcard tc${n}"><b><span class="dot"></span>${n} ${short(n)}: ${k.hard[0]}</b><p>${k.hard[1]}</p></div>`};
+  $('hardBox').innerHTML=(t?one(t.n)+'<details class="more"><summary>See all nine</summary>'+[1,2,3,4,5,6,7,8,9].filter(n=>n!==t.n).map(one).join('')+'</details>':[1,2,3,4,5,6,7,8,9].map(one).join(''))+
+  `<div class="willnote in"><b>Will's note</b><p>The line I boxed in my copy is from the Seven section: facing what we fear is part of the price of healing. That's true for every number. I don't get to skip the hard feeling and keep the growth.</p></div>`}
+/* dodges */
+const dodgeSel={};
+function drawDodge(){const t=shT();if(!t){$('dodgeBox').innerHTML='<p class="small">Pick a type at the top of this path to see its common escapes.</p>';return}const L=KY[t.n].dodge,s=dodgeSel[t.n]||(dodgeSel[t.n]=[]);
+  $('dodgeBox').innerHTML=chipSet(L,s,'dg','Ways I dodge')+(s.length?`<div class="glow"><p>You caught ${s.length===1?'one':s.length}. Next time it starts, try saying it out loud, even just to yourself: "There I go, ${L[s[0]].charAt(0).toLowerCase()+L[s[0]].slice(1)}." Then do the next honest thing.</p></div>`:'');
+  $('dodgeBox').querySelectorAll('[data-dg]').forEach(b=>b.onclick=()=>{const i=+b.dataset.dg,j=s.indexOf(i);j<0?s.push(i):s.splice(j,1);drawDodge()})}
+/* conflict */
+function drawConflict(){$('conflictBox').innerHTML=`<div class="ctable">${CONFLICT.map(c=>`<div><b>${c[0]}</b><p><span>What usually happens:</span> ${c[1]}</p><p><span>What helps:</span> ${c[2]}</p></div>`).join('')}</div><p class="small">Keyes adds a fourth move to fight, flight, and giving in: reframing, seeing the same thing from a new angle. Fight with words, not weapons. Work a little at a time. Feelings like rage, despair, or betrayal are part of the way through, not the place to stop.</p>`}
+/* betrayal */
+let bet={step:0,a:['','',''],react:null};
+function drawBet(){const w=$('betWrap');const s=bet.step;const nav=`<div class="row">${s>0?'<button class="btn ghost" id="betBack">Back</button>':''}${s<4?'<button class="btn" id="betNext">Next</button>':''}</div>`;
+  const prog=`<div class="steps">${[0,1,2,3,4].map(i=>`<i class="${i<=s?'on':''}"></i>`).join('')}</div>`;let b='';
+  if(s===0)b=`<h4>1. Remember</h4><p>Keyes starts with a simple question: what's the first betrayal that comes to mind? Then think of one you lived through yourself.</p><label for="bt0">A betrayal I experienced (a few words is enough)</label><textarea id="bt0" rows="2">${esc(bet.a[0])}</textarea>`;
+  if(s===1)b=`<h4>2. Your first response</h4><p>What did you feel first? What did you do: fight, run, explain it away, or decide nothing could be done? Tap the one closest to your reaction.</p><div class="opts" id="betOpts"></div><div id="betReveal"></div>`;
+  if(s===2)b=`<h4>3. Withstand the storm</h4><p>Keyes says the task is to ride out the emotional storm, see your pattern in it, and wrestle with it. Two things matter here:</p><ul><li><b>The one betrayed is not to blame.</b> Seeing your pattern doesn't make it your fault.</li><li><b>Betrayal is often also disillusionment.</b> It's painful, but it can break an illusion we were living in, and help us see others and ourselves as we really are.</li></ul><label for="bt1">What illusion, if any, did this break?</label><textarea id="bt1" rows="2">${esc(bet.a[1])}</textarea>`;
+  if(s===3)b=`<h4>4. Forgiveness</h4><p>Keyes is careful here, and I want to be too:</p><ul><li>Forgiving is not excusing. What happened was wrong.</li><li>Forgiveness means I stop holding on to the story. I let go of my claim to settle the score.</li><li>Reconciling with the person may never happen, and sometimes it shouldn't. Each situation needs its own response.</li><li>Trust and betrayal belong together. Only someone we trusted can betray us.</li></ul><div class="verse">Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you.<cite>Colossians 3:13, NIV</cite></div><label for="bt2">One step toward letting go of the story (it can be small)</label><textarea id="bt2" rows="2">${esc(bet.a[2])}</textarea>`;
+  if(s===4)b=`<h4>5. Jesus knows this</h4><p>Keyes points out that Jesus was betrayed by Judas, denied by Peter, and felt forsaken on the cross. She traces the steps: trust, betrayal, forgiveness by the one betrayed, making amends by the betrayer, and finally peace with what happened, even if not with each other.</p><div class="verse">Judas, are you betraying the Son of Man with a kiss?<cite>Luke 22:48, NIV (excerpt)</cite></div><div class="verse">My God, my God, why have you forsaken me?<cite>Matthew 27:46, NIV (excerpt)</cite></div><p>And after Peter's denial, Jesus came back to him on the shore and gave him work to do: "Feed my sheep" (John 21:17, NIV). Restoration is possible. It isn't required of you on any schedule.</p><p class="prayer">Jesus, You were betrayed by a friend. You know this hurt from the inside. Help me stop carrying the story, protect me where I need protecting, and heal what was broken. Amen.</p><div class="row"><button class="btn" id="betSave">Save to journal</button><button class="btn ghost" id="betClear">Clear my answers</button><span class="small" id="betMsg"></span></div>`;
+  w.innerHTML=prog+b+nav;
+  ['bt0','bt1','bt2'].forEach((id,i)=>{if($(id))$(id).oninput=e=>bet.a[i]=e.target.value});
+  if(s===1){const order=[8,5,7,1,4,2,3,6,9];$('betOpts').innerHTML=order.map(n=>`<button class="${bet.react===n?'sel':''}" data-br="${n}">${KY[n].betray.split('.')[0]}</button>`).join('');
+    $('betOpts').querySelectorAll('[data-br]').forEach(x=>x.onclick=()=>{bet.react=+x.dataset.br;drawBet()});
+    if(bet.react)$('betReveal').innerHTML=`<div class="glow"><p>${KY[bet.react].betray}</p><p class="small">Keyes links this reaction to the ${bet.react} program. It's a clue, not a label. Most of us use more than one.</p></div>`}
+  if($('betNext'))$('betNext').onclick=()=>{bet.step++;drawBet();w.scrollIntoView({block:'start'})};if($('betBack'))$('betBack').onclick=()=>{bet.step--;drawBet()};
+  if($('betSave'))$('betSave').onclick=()=>saveJ('Betrayal and forgiveness:\n',[bet.a[0]&&'What happened: '+bet.a[0],bet.react&&'My first reaction: '+KY[bet.react].betray.split('.')[0],bet.a[1]&&'Illusion it broke: '+bet.a[1],bet.a[2]&&'One step toward letting go: '+bet.a[2]].filter(Boolean).join('\n'),'betMsg');
+  if($('betClear'))$('betClear').onclick=()=>{bet={step:0,a:['','',''],react:null};drawBet()}}
+$('betOpen').onclick=()=>{$('betOpen').classList.add('hide');$('betWrap').classList.remove('hide');drawBet()};
+/* family map */
+let fam=[{who:'',near:3,words:'',msg:''},{who:'',near:3,words:'',msg:''}],famQ=['','','',''];
+function drawFamMap(){const pts=fam.filter(f=>f.who.trim());const R=[0,118,92,66,44,26];
+  let s=`<svg viewBox="0 0 300 300" class="fammap" role="img" aria-label="Family map: people placed by how close they felt"><circle cx="150" cy="150" r="130" fill="none" stroke="rgba(227,180,90,.18)"/><circle cx="150" cy="150" r="80" fill="none" stroke="rgba(227,180,90,.12)"/><circle cx="150" cy="150" r="30" fill="none" stroke="rgba(227,180,90,.10)"/><circle cx="150" cy="150" r="16" fill="#e3b45a"/><text x="150" y="155" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1408">Me</text>`;
+  pts.forEach((f,i)=>{const a=-Math.PI/2+i*2*Math.PI/Math.max(pts.length,1),r=R[f.near]||66,x=150+r*Math.cos(a),y=150+r*Math.sin(a);s+=`<line x1="150" y1="150" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke="rgba(227,180,90,${.1+f.near*.08})" stroke-width="${f.near}"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="11" fill="#173038" stroke="#e3b45a"/><text x="${x.toFixed(1)}" y="${(y+25).toFixed(1)}" text-anchor="middle" font-size="11" fill="#ece6d6">${esc(f.who.slice(0,14))}</text>`});
+  return s+'</svg>'}
+function drawFam2(){const w=$('famWrap');
+  w.innerHTML=`<p>Keyes uses an exercise called a family sculpture, usually done with clay. Here's a simpler version. Think back to before you started school. Who was around? Add each person, how close or far they felt, two or three words for how they felt to you, and the message you picked up from them, in words or in how they acted.</p>
+  <p class="small">Use roles like "Mom," "Dad," "Grandma," or a nickname. You don't need full names.</p>
+  <div id="famRows">${fam.map((f,i)=>`<div class="famrow"><div class="two"><div><label for="fw${i}">Person</label><input type="text" id="fw${i}" value="${esc(f.who)}" placeholder="Mom"></div><div><label for="fn${i}">How close they felt</label><input type="range" id="fn${i}" min="1" max="5" value="${f.near}" aria-valuetext="${['','very far','far','in between','close','very close'][f.near]}"><div class="lvl"><span>Far</span><span>Close</span></div></div></div><label for="fd${i}">Two or three words</label><input type="text" id="fd${i}" value="${esc(f.words)}" placeholder="busy, loving, tense"><label for="fm${i}">The message I picked up</label><input type="text" id="fm${i}" value="${esc(f.msg)}" placeholder="Don't be a bother."></div>`).join('')}</div>
+  <div class="row"><button class="btn sm ghost" id="famAdd">Add a person</button>${fam.length>1?'<button class="btn sm ghost" id="famDel">Remove the last one</button>':''}</div>
+  <div id="famSvg">${drawFamMap()}</div>
+  <p class="small">Keyes notes what people often notice first: who sits at the center usually held the power, and leaving yourself out of the picture is always meaningful.</p>
+  <h4>Four questions</h4>${[["Who in your life now sends messages that sound like the ones you heard growing up? A boss, a church, a spouse, your kids?","fq0"],["Which of those messages do you now say to yourself? Keyes's example: a parent's \"work hard\" becomes \"I'm a hard worker, maybe a workaholic.\"","fq1"],["Look at one person on the map. What was missing for them? Who could have helped them?","fq2"],["What do you want to change now? What has to happen first? How, and when?","fq3"]].map((q,i)=>`<label for="${q[1]}">${q[0]}</label><textarea id="${q[1]}" rows="2">${esc(famQ[i])}</textarea>`).join('')}
+  <p>Keyes calls this last step a redecision: an honest look at your life today, your abilities today, and the strength to choose a better way of living. The child made the best decision they could. The adult gets to decide again.</p>
+  <div class="row"><button class="btn" id="famSave">Save to journal</button><button class="btn ghost" id="famClear">Clear this map</button><span class="small" id="famMsg"></span></div>`;
+  fam.forEach((f,i)=>{$('fw'+i).oninput=e=>{f.who=e.target.value;$('famSvg').innerHTML=drawFamMap()};$('fn'+i).oninput=e=>{f.near=+e.target.value;e.target.setAttribute('aria-valuetext',['','very far','far','in between','close','very close'][f.near]);$('famSvg').innerHTML=drawFamMap()};$('fd'+i).oninput=e=>f.words=e.target.value;$('fm'+i).oninput=e=>f.msg=e.target.value});
+  famQ.forEach((q,i)=>$('fq'+i).oninput=e=>famQ[i]=e.target.value);
+  $('famAdd').onclick=()=>{if(fam.length<10){fam.push({who:'',near:3,words:'',msg:''});drawFam2()}};if($('famDel'))$('famDel').onclick=()=>{fam.pop();drawFam2()};
+  $('famClear').onclick=()=>{fam=[{who:'',near:3,words:'',msg:''},{who:'',near:3,words:'',msg:''}];famQ=['','','',''];drawFam2()};
+  $('famSave').onclick=()=>saveJ('Family map:\n',fam.filter(f=>f.who.trim()).map(f=>`${f.who} (closeness ${f.near} of 5)${f.words?': '+f.words:''}${f.msg?'. Message: '+f.msg:''}`).join('\n')+(famQ.some(q=>q.trim())?'\n\n'+famQ.map((q,i)=>q.trim()?['Who sends these messages now','What I tell myself','What was missing for them','What I want to change'][i]+': '+q.trim():'').filter(Boolean).join('\n'):''),'famMsg')}
+$('famOpen').onclick=()=>{$('famOpen').classList.add('hide');$('famWrap').classList.remove('hide');drawFam2()};
+/* early messages addition */
+function drawEarlyKy(){const t=shT();if(!t||!$('earlyBox'))return;const k=KY[t.n];
+  $('earlyBox').insertAdjacentHTML('beforeend',`<div class="kymsg"><b>Short messages Keyes says a child with ${t.n} patterns may have absorbed</b><ul>${k.msgs.map(m=>`<li>"${m}"</li>`).join('')}</ul><b>The survival decision</b><p>${k.strategy}</p><p class="small">These aren't things anyone necessarily said out loud. They can come through tone, absence, or example, and many parents never meant them. Keyes's case of a furniture designer shows how it works: he heard "don't aim too high," "don't be a bother," and "who needs you," and decided to play it safe, keep his distance, and stay small. As an adult he decided again. You can too.</p></div>`)}
+/* letters */
+const letA=['','','',''];
+function drawLet(){const P=[["A letter from the child you were","Write down whatever memories you have from each of your first twelve years. As an adult, how do you see that child? What did they need? What feelings did they hold back: fear, anger, sadness? Then let that child write a letter to the parent of the past."],["Your parent's story, in their voice","Later, after you've done some of the other work, write your most difficult parent's life story as if you were them. Their childhood, their dreams at your age, how they chose their spouse, what was going on when you were born, what they hoped for you, and how they saw the trouble between you. Then take a walk and notice what changed in how you see your family."],["What I'm grateful for, and what we'll never agree on","Now write your other feelings: gratitude, forgiveness, and, if your parent is still living, the issues you'll never agree on and how you'll handle them. If you feel completely stuck, imagine the wisest person who cares deeply for you, and write down what they would say, sentence by sentence."],["Thank you","Keyes ends with gratitude: for life, and for whatever that parent wanted to give you, even if they couldn't. She passes on a line from Anthony de Mello: you can't feel depressed and grateful at the same time. Unspoken thanks can block life as much as any other feeling. Then, when you're ready, do the other parent."]];
+  $('letWrap').innerHTML=P.map((p,i)=>`<div class="pstep"><b>${i+1}. ${p[0]}</b><p>${p[1]}</p><label for="lt${i}">Write here, or in a paper journal</label><textarea id="lt${i}" rows="4">${esc(letA[i])}</textarea><div class="row"><button class="btn sm" data-ls="${i}">Save this to journal</button><span class="small" id="ltm${i}"></span></div></div>`).join('')+`<div class="verse">Honor your father and your mother, so that you may live long in the land the LORD your God is giving you.<cite>Exodus 20:12, NIV</cite></div><p class="small">Honoring a parent doesn't mean pretending. It can include telling the truth, setting a boundary, and still giving thanks for what was good.</p>`;
+  P.forEach((p,i)=>{$('lt'+i).oninput=e=>letA[i]=e.target.value;$('letWrap').querySelector(`[data-ls="${i}"]`).onclick=()=>saveJ(p[0]+':\n',letA[i],'ltm'+i)})}
+$('letOpen').onclick=()=>{$('letOpen').classList.add('hide');$('letWrap').classList.remove('hide');drawLet()};
+/* inner meeting */
+let parts=[],meetA={};
+function drawMeet(){$('partChips').innerHTML=PARTS.map((p,i)=>`<button class="chip ${parts.includes(i)?'on':''}" data-pt="${i}" data-t="${p[2]}">${p[0]}</button>`).join('');
+  $('partChips').querySelectorAll('[data-pt]').forEach(b=>b.onclick=()=>{const i=+b.dataset.pt,j=parts.indexOf(i);j<0?parts.push(i):parts.splice(j,1);drawMeet()});
+  if(!parts.length){$('meetBox').innerHTML='<p class="small">Pick two or more parts to start the meeting.</p>';return}
+  $('meetBox').innerHTML=parts.map(i=>{const p=PARTS[i];return`<div class="pstep tc${p[2]}"><b><span class="dot"></span>${p[0]}</b><p class="small">${p[1]}</p>${MEETQ.map((q,k)=>`<label for="mq${i}_${k}">${q}</label><input type="text" id="mq${i}_${k}" value="${esc((meetA[i]||[])[k]||'')}">`).join('')}</div>`}).join('')+
+  `<p>Then add the real agenda: a relationship problem, a decision at work, whatever's on your mind. Let each part speak to it. You're the chairperson. Listen to all of them, and you make the call.</p><div class="row"><button class="btn" id="meetSave">Save to journal</button><span class="small" id="meetMsg"></span></div>`;
+  parts.forEach(i=>MEETQ.forEach((q,k)=>$(`mq${i}_${k}`).oninput=e=>{(meetA[i]=meetA[i]||[])[k]=e.target.value}));
+  $('meetSave').onclick=()=>saveJ('Inner meeting:\n',parts.map(i=>{const a=meetA[i]||[];return a.some(x=>x&&x.trim())?PARTS[i][0]+': '+MEETQ.map((q,k)=>a[k]&&a[k].trim()?q+' '+a[k].trim():'').filter(Boolean).join(' | '):''}).filter(Boolean).join('\n'),'meetMsg')}
+/* observe */
+let yesList=[],yesDone=[];
+function drawObs(){$('obsBox').innerHTML=`<div class="pstep"><b>The awareness stream (3 minutes)</b><p>Sit still. Say, or quietly notice, whatever comes into awareness: sounds, sights, smells, body sensations, thoughts, images. Don't hold on to any of it, don't push it away, and don't pick favorites. When you catch yourself leaving your senses to remember, imagine, compare, or list what you should be doing, just notice that too.</p><div id="obsTimer"></div></div>
+  <div class="pstep"><b>The "should" check</b><p>As kids, "should" meant what others expected, so we'd get rewarded and avoid trouble. As adults it can mean living by a deeper sense of what's good. Under stress we slide back to the kid version. Next time you hear "I should" in your head, ask: whose voice is this?</p></div>
+  <div class="pstep"><b>Silence</b><p>Keyes quotes Anthony de Mello: the way to God goes through silence, beyond words and thoughts. The task of silence is to stop doing, then look and listen. She also asks a hard question: what do you actually worship? It may not be what you think. Take time instead of saving time.</p><div class="verse">He says, "Be still, and know that I am God."<cite>Psalm 46:10, NIV (excerpt)</cite></div></div>
+  <div class="pstep"><b>Saying yes</b><p>Keyes estimates that most of what upsets us can't be changed. Change what you can, accept what you can't. De Mello's practice: list the things in your life you know you can't change, then say yes to each one.</p><label for="yesIn">Something I can't change</label><div class="row" style="margin-top:4px"><input type="text" id="yesIn" style="flex:1"><button class="btn sm" id="yesAdd">Add</button></div><ul class="yeslist">${yesList.map((y,i)=>`<li class="${yesDone.includes(i)?'done':''}"><span>${esc(y)}</span><button class="btn sm ${yesDone.includes(i)?'':'ghost'}" data-yes="${i}">${yesDone.includes(i)?'Yes ✓':'Say yes'}</button></li>`).join('')}</ul>${yesList.length&&yesDone.length===yesList.length?'<p class="prayer">God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference. Amen.</p><div class="verse">Come to me, all you who are weary and burdened, and I will give you rest.<cite>Matthew 11:28, NIV</cite></div>':''}<p class="small">This list isn't saved. Saying yes doesn't mean saying it's good. It means you stop fighting what is, so your strength goes to what you can change.</p></div>
+  <div class="pstep"><b>The news story</b><p>Tell a recent news story to someone. Keyes noticed that the way we tell it usually connects to our own life. One person's victim story is another's lesson in right and wrong. In her example, a man telling a story about a crash at sea realized his workaholic side was "asleep at the wheel" of his family's holidays. Ask: what part of me is in this story?</p></div>`;
+  timer('obsTimer',180,'Awareness stream');
+  $('yesAdd').onclick=()=>{const v=$('yesIn').value.trim();if(v&&yesList.length<15){yesList.push(v);drawObs();$('yesIn').focus()}};$('yesIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('yesAdd').click()}};
+  $('obsBox').querySelectorAll('[data-yes]').forEach(b=>b.onclick=()=>{const i=+b.dataset.yes;if(!yesDone.includes(i))yesDone.push(i);drawObs()})}
+/* talks */
+function drawTalk(){const t=shT();$('talkBox').innerHTML=`<p><b>Topic${t?' for type '+t.n:''}:</b> ${t?TALKTOPIC[t.n]:'pick a type at the top of this path for a suggested topic, or choose your own'}. Talk about how you experience it, how it makes you feel, what it costs, and anything else that comes up.</p><div id="talkTimer"></div><p class="small">Keyes's order for a program like the Two's: first avoiding your own needs, next time manipulation in relationships, and so on through every part of your program.</p>`;timer('talkTimer',900,'Talk time (switch when it ends)')}
+/* life line */
+let age='',merton='';
+function drawLife(){const a=+age;const segs=a>0&&a<111?Array.from({length:Math.ceil(a/7)},(_,i)=>[i*7,Math.min(i*7+6,a)]):[];
+  $('lifeBox').innerHTML=`<label for="lifeAge">Your age (only used to list your chapters; not saved)</label><input type="text" inputmode="numeric" id="lifeAge" value="${esc(age)}" style="max-width:120px">
+  ${segs.length?`<ol class="chap">${segs.map(s=>`<li><b>Ages ${s[0]} to ${s[1]}</b><span>What was this time about? Who were the important people? What questions did you have to solve? What troubled you? What did you learn, and what strengths did you gain?</span></li>`).join('')}</ol>`:''}
+  <h4>Looking ahead</h4><ul><li>What choices do you face now: in body, mind, faith, money, relationships, and community?</li><li>Where do you want to be in five years? What work and relationships do you want in your life?</li><li>When you come to die, what will you want your life to have included?</li></ul>
+  <h4>Two questions from Thomas Merton</h4><p>Keyes opens her program with the monk Thomas Merton's idea that you'd really know him if you asked two things: what he thought he was living for, and what he thought was keeping him from living fully for it.</p><label for="mertonA">What am I living for? What keeps me from living fully for it?</label><textarea id="mertonA" rows="3">${esc(merton)}</textarea><div class="row"><button class="btn" id="mertonSave">Save to journal</button><span class="small" id="mertonMsg"></span></div>`;
+  $('lifeAge').onchange=e=>{age=e.target.value.replace(/\D/g,'').slice(0,3);drawLife()};$('mertonA').oninput=e=>merton=e.target.value;$('mertonSave').onclick=()=>saveJ('What I am living for:\n',$('mertonA').value,'mertonMsg')}
+/* stories */
+function drawStories(){$('storyBox').innerHTML=`<p>Keyes believed we understand our own lives by listening to other people's stories. These are retold in my own words, with the details left out that belong only to the people in them.</p>
+  <div class="story tc1"><b><span class="dot"></span>Martha: a One who swallowed her anger</b><p>Martha was a nurse, and a One. At 67 she came for help because she felt "bound up," as if she'd never really lived, and a low mood came back every fall. For years her mother had lived with her family. Martha felt angry about how much that cost her marriage and her freedom, but as a One she saw anger as a fault, so she swallowed it. Then she did the opposite of what she felt: she gave her mother an extraordinary level of care, turned down her husband's offers to help, and didn't let herself see that her mother could manage more than she thought.</p><p>What she learned:</p><ul><li>Feelings are signals that point toward action. We cut a feeling off when the action it calls for seems too costly. Owning a feeling doesn't mean acting on it while it's hot. It means letting it inform what we think and choose.</li><li>Her resistance to change was a strength. She'd been the "good girl" her whole life. She had the right to her own timing.</li><li>Both she and her mother had coped as well as they knew how at the time. Seeing that other choices existed back then opened up choices now.</li><li>Her low mood was a signal that something in her current life could change.</li><li>Her shadow held anger and stubbornness, but it also held playfulness, imagination, and the freedom to enjoy her husband and her own life.</li></ul><p class="small">Keyes notes that new growth never felt like the miracle Martha wanted. It felt unsettling. Old pain is familiar. But near the end, Martha dreamed it was Christmas and children were about to open doors.</p></div>
+  <div class="story"><b><span class="dot gold"></span>Dante: down before up</b><p>Dante's <i>Divine Comedy</i> opens with a man waking up in a dark wood in midlife, lost. The things he used to chase suddenly feel empty. Keyes reads the journey as three states we all know: hell, purgatory, and paradise, here and now.</p><ul><li>We find a guide only when we admit we need help.</li><li>The way out goes down first, into unpleasant self-knowledge.</li><li>Just inside the gate are the fence-sitters: people who know what must be done and keep counting the cost. That one stings.</li><li>There's a thin line we don't like to notice when we cross it: between desire and lust, enjoying good things and greed, honest anger and quiet cruelty.</li><li>The only way out of hell is to accept a different kind of suffering, the kind that heals: searching for meaning and taking responsibility for the life we've made.</li><li>Purgatory is where we learn contemplation: looking at our life with both feeling and clear thought.</li></ul><p>Keyes, following William Soskin, describes sin as an error that keeps producing more error. Confession wipes the board clean so we can see again.</p><div class="verse">If we confess our sins, he is faithful and just and will forgive us our sins and purify us from all unrighteousness.<cite>1 John 1:9, NIV</cite></div></div>
+  <div class="story tc4"><b><span class="dot"></span>Max: a Four who couldn't let himself win</b><p>Max was a gifted engineer and musician with a perfectionist streak. His mother, a talented woman whose gifts never had room to grow, taught him that their family was "unlucky": work hard, but don't expect your dreams to come true. He lived it. Success always seemed just out of reach. He married a playful, outgoing woman with Seven qualities he needed, then came to see those same qualities as shallow and irresponsible. They each saw the other's shadow clearly and refused to see their own.</p><p>What he learned:</p><ul><li>Under a long low mood there can be a strong desire, for love, for success, for strength, that a person doesn't dare let surface.</li><li>Success scared him, because it meant his buried wanting and anger were breaking through.</li><li>He had to stop withdrawing at key moments, let people see his flaws, stop caring for everyone else while losing himself, and give up seeing himself as a romantic victim.</li><li>His mother's message had one error: her life wasn't his. Different time, different place, different chances.</li><li>Workaholism is the addiction society applauds. It and its opposite, laziness, can both be ways to avoid real relationship. Change starts when we act on our own behalf instead of waiting to be rescued.</li></ul><p class="small">Keyes notes the signs of a projection: we deny it with passion, we can't be talked out of it, and when it finally weakens we often feel flat and drained before the hidden part comes to light.</p></div>
+  <div class="story"><b><span class="dot gold"></span>The rainmaker</b><p>An old Chinese story Keyes tells: a village in drought sent for a rainmaker. He came, picked a small house, put it in order, and went about his ordinary life. After a few days, the rain came. As we learn to see from the point of view of the people in our lives and put our own house in order, things around us change too, so softly we hardly notice it starting.</p><p>She closes her exercises with a story from de Mello. A disciple complained that the teacher told stories but never explained them. The teacher asked how he'd like it if someone chewed his fruit for him before handing it over. No one can find your meaning for you.</p></div>`}
+/* journey */
+function drawJourney(){const t=shT();$('journeyBox').innerHTML=`<div class="jtable">${[1,2,3,4,5,6,7,8,9].map(n=>`<div class="jrow tc${n} ${t&&t.n===n?'mine':''}"><span class="jn">${n}</span><span class="jsin">${KYSIN[n][0]}</span><span class="jprog">${KYALT[n]||KY[n].prog}</span><span class="jarrow" aria-hidden="true">→</span><span class="jstr">${KYSIN[n][1]}</span></div>`).join('')}</div><p class="small">Names from Keyes's summary chart. Her chapters use slightly different names for some programs.</p>
+  <h4>Dante's mountain: love put right</h4><p>In Keyes's reading of Dante, every shadow is a form of love that got bent, and bent love can be straightened.</p>${DANTE.love.map(d=>`<div class="pstep"><b>${d[0]}: ${d[1].join(', ')}</b><p>${d[2]}</p></div>`).join('')}
+  <p>The people Dante meets in paradise are all different. The goal isn't perfection. It's completeness: becoming the person only you can be.</p>`}
+/* integration */
+function drawInteg(){$('integBox').innerHTML=`<p><b>Reframing is the fourth way.</b> Under sudden stress we fight, run, or give in. Keyes calls reframing the human alternative: seeing the same situation from a wider angle so more of it fits. It starts with one person at a time.</p>
+  <p><b>Laughter helps.</b> Humor swaps wit for violence. The moment we break our usual way of seeing and laugh, we share a clearer view with the people around us. Keyes tells of civil rights leader James Farmer, who used humor in a story about a man on a segregated bus to reach the opposite feelings in his listeners. When we can laugh at ourselves, healing begins. When we laugh together at something frightening, we bond and get through it.</p>
+  <div class="verse">A cheerful heart is good medicine, but a crushed spirit dries up the bones.<cite>Proverbs 17:22, NIV</cite></div>
+  <p><b>Start with the first step.</b> We can't take on every problem. Start with the ones you're connected to or that move you. Picture the best outcome for everyone, then work backward: what would need to change right before that? And before that? Keep going until you find the first step you can actually take.</p>
+  <p><b>Families and groups have shadows too.</b> Family counselors notice that one member, often a child, can end up carrying the shadow of the whole family. The help comes when the family sees what that child's behavior is pointing to and makes room for their view. Groups do the same thing with scapegoats. Ask: who benefits from this? Give each side its dignity. Healing only starts when we're willing to look directly and agree to the encounter.</p>
+  <p><b>Leaders of a different kind.</b> In Keyes's view, the leadership that brings healing doesn't come first from the "power" leaders who like control, but from relationship leaders who hear feelings, and visionary leaders who reframe and see new possibilities. Many of them don't realize they're leading at all.</p>
+  <p><b>Wholeness, not perfection.</b> Keyes ends with the idea that each of us faces some version of all nine tasks over a lifetime. The patterns are energy that can change. The pressure to grow keeps coming back until we get the message. And the deeper we become ourselves, the more deeply we connect with other people.</p>
+  <div class="willnote in"><b>Will's note</b><p>Keyes's line that stays with me: the only thing you need to do is become the person only you can be. As a Christian, I'd say it this way. God made one of you. Shadow work is letting Him finish what He started.</p></div>
+  <div class="verse">Being confident of this, that he who began a good work in you will carry it on to completion until the day of Christ Jesus.<cite>Philippians 1:6, NIV</cite></div>
+  <p class="small">Pascal's line, which Keyes quotes, fits here: you have no choice; you must place your bet.</p>`}
+function drawShadow2(){drawLit();drawCar();drawGroups();drawKy();drawTheyI();drawProj();drawOpp();drawHard();drawDodge();drawConflict();drawEarlyKy();drawMeet();drawObs();drawTalk();drawLife();drawStories();drawJourney();drawInteg();
+  if(!$('famWrap').classList.contains('hide'))drawFam2();}
+
 let navByUser=false;
 
 const ICONS={results:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
