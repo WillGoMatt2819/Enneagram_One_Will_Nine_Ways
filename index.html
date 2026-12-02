@@ -550,12 +550,12 @@ body.night .linkbtn{color:#ffd88a}
   <h3>Scripture</h3>
   <p>Scripture quotations taken from The Holy Bible, New International Version® NIV® Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc. Used with permission. All rights reserved worldwide.</p>
   <div class="card" id="legalCard"><h3 style="margin-top:0">An independent, personal project</h3>
-  <p>I made this on my own time, as a private person. It isn't affiliated with, sponsored by, or endorsed by the U.S. Navy, the U.S. Marine Corps, the Department of Defense, the VA, Simpson University, any hospital or employer I've worked for, The Christian and Missionary Alliance, The Enneagram Institute, any author on the Book shelf, or Venmo. Names like these appear only to give credit or to describe my background honestly. Enneagram Institute® and RHETI® are trademarks of their owners.</p>
+  <p>I made this on my own time, as a private person. It isn't affiliated with, sponsored by, or endorsed by the U.S. Navy, the U.S. Marine Corps, the Department of Defense, the VA, Simpson University, any hospital or employer I've worked for, any church or denomination, The Enneagram Institute, any author on the Book shelf, or Venmo. Names like these appear only to give credit or to describe my background honestly. Enneagram Institute® and RHETI® are trademarks of their owners.</p>
   <h3>Privacy</h3>
   <ul><li>This app has no accounts, no ads, no analytics, and no tracking. It doesn't collect or send anything about you.</li>
   <li>Quiz results, journal entries, and other notes stay in this browser on this device, using its local storage. You can see and delete them anytime under "What is saved, and how to delete it" on this page. Anyone using the same browser profile can see them. Clearing your browser data also removes them.</li>
   <li>Fonts are built into the file, so opening the app doesn't contact any outside server.</li>
-  <li>The only things that leave the app are what you choose: tapping the Venmo contribution link, an email link, or an outside website.</li>
+  <li>The only things that leave the app are what you choose: tapping the Venmo contribution link, an email link, a church map search, or an outside website.</li>
   <li>The family map, letters, betrayal walk-through, and inner meeting save nothing unless you tap Save.</li></ul>
   <h3>Contributions</h3>
   <p>Contributions go to me personally as a gift. I'm not a charity or a nonprofit, contributions aren't tax-deductible, and they don't fund any veterans' organization or cause. Contributing is optional and unlocks nothing.</p>
@@ -955,8 +955,17 @@ the list isn’t finished. Amen.</p>
   <p>That's the part I needed most. As a One, I've spent a lot of my life trying to get things right. The gospel says the most important thing is already done. Jesus did it. All of us are sinners, and God's grace is enough for every one of us. No one is left out.</p>
   <h3>A prayer, if you're ready</h3><p class="small">The words don't save you. Jesus does. This is just a way to tell Him.</p>
   <p class="prayer">Jesus, I admit I've sinned and I can't save myself. I believe You are God's Son, that You died for me and rose again. I choose You. Thank You for Your grace. Be my Savior and my Lord. Amen.</p>
-  <h3>What next</h3><ul><li>Tell someone you trust.</li><li>Start reading the Gospel of John.</li><li>Find a church family. If you'd like one in the tradition I belong to, The Christian and Missionary Alliance has a church finder at <a href="https://www.cmalliance.org" target="_blank" rel="noopener noreferrer">cmalliance.org</a>.</li><li>Talk with a pastor about baptism and next steps.</li></ul></div>
-  <div class="card"><h3 style="margin-top:0">Jesus, all the way through</h3><p>I belong to The Christian and Missionary Alliance. The Alliance sums up the gospel in four words about Jesus, called the Fourfold Gospel: He is our <b>Savior</b>, our <b>Sanctifier</b>, our <b>Healer</b>, and our <b>Coming King</b>.</p>
+  <h3>What next</h3><ul><li>Tell someone you trust.</li><li>Start reading the Gospel of John.</li><li>Find a church family. You can search for one near you below.</li><li>Talk with a pastor about baptism and next steps.</li></ul></div>
+  <div class="card churchfind" id="churchFind"><h3 style="margin-top:0">Find a church family, or just ask your questions</h3>
+  <p>Whatever you decided above, the next responsible step is the same: don't walk this alone. Find a church that teaches the Bible and points to Jesus, and get to know the people there. If you're not ready for that, start by asking questions. Talk to a pastor, a Christian friend, or me. Honest questions are welcome. God isn't afraid of them.</p>
+  <label for="zipIn">Your ZIP code</label>
+  <div class="row" style="margin-top:4px"><input type="text" id="zipIn" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="96002" style="max-width:130px"><button class="btn" id="zipG">Search Google Maps</button><button class="btn ghost" id="zipA">Search Apple Maps</button></div>
+  <p class="small" id="zipMsg" role="status">Opens a map in a new tab with churches near that ZIP code. Your ZIP code goes only to the map service you choose, and this app doesn't save it.</p>
+  <h3>What to look for</h3>
+  <ul><li>They teach that we're saved by grace through faith in Jesus, not by our own works.</li><li>They treat the Bible as God's word and teach from it.</li><li>They welcome questions and newcomers, and you can find what they believe on their website.</li><li>Visit more than once. Talk with a pastor. Give it a little time.</li></ul>
+  <p class="small">The map results aren't my recommendations. They're just churches near you, so use the list above to look for a good fit.</p>
+  <p class="small">Still have questions? Email me: <a data-wmail-link href="#"><span data-wmail></span></a></p></div>
+  <div class="card"><h3 style="margin-top:0">Jesus, all the way through</h3><p>I see the whole gospel in four things Jesus is for us: He is our <b>Savior</b>, our <b>Sanctifier</b>, our <b>Healer</b>, and our <b>Coming King</b>.</p>
   <p>That's how this app fits together for me. Salvation is Christ our Savior, and it's a gift. The growth that the rest of this app talks about, including shadow work, is Christ our Sanctifier: something He does in us over time, not something we earn.</p></div>
   <div class="card"><p>If you're not there yet, you're still welcome here. Every part of this app is yours to use, and you can come back to this page anytime.</p></div>
   <div class="disc" data-disc="short"></div>
@@ -2430,6 +2439,11 @@ const WM=['will','gendron'].join('.')+String.fromCharCode(64)+['gmail','com'].jo
 document.querySelectorAll('[data-wmail]').forEach(e=>e.textContent=WM);
 document.querySelectorAll('[data-wmail-link]').forEach(a=>{a.href='mailto:'+WM+'?subject='+encodeURIComponent('One Will, Nine Ways')});
 $('bkMail').onclick=()=>{const t=$('bkFb').value.trim();location.href='mailto:'+WM+'?subject='+encodeURIComponent("Feedback on Where There's a Will, There's Room to Grow")+'&body='+encodeURIComponent(t||'')};
+/* church search */
+function zipGo(kind){const z=($('zipIn').value||'').replace(/\D/g,'').slice(0,5);if(z.length!==5){$('zipMsg').textContent='Enter a 5-digit ZIP code.';$('zipIn').focus();return}
+  const q=encodeURIComponent('churches near '+z);const url=kind==='a'?'https://maps.apple.com/?q='+q:'https://www.google.com/maps/search/'+q;
+  const w=window.open(url,'_blank');if(w){try{w.opener=null}catch(e){}}$('zipMsg').innerHTML=(w?'Opened in a new tab. ':'')+'If nothing opened, <a href="'+url+'" target="_blank" rel="noopener noreferrer">tap here for the map</a>.'}
+$('zipG').onclick=()=>zipGo('g');$('zipA').onclick=()=>zipGo('a');$('zipIn').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();zipGo('g')}};
 /* book feedback */
 $('bkCopy').onclick=async()=>{const t=$('bkFb').value.trim();if(!t){$('bkMsg').textContent='Write something first.';return}let ok=false;try{await navigator.clipboard.writeText('Feedback on Where There\'s a Will, There\'s Room to Grow:\n'+t);ok=true}catch(e){}if(!ok){$('bkFb').select();try{ok=document.execCommand('copy')}catch(e){}}$('bkMsg').textContent=ok?'Copied. Paste it into a text or email to Will.':'Selected. Copy it and send it to Will.'};
 /* tips */
