@@ -296,6 +296,9 @@ body.night .linkbtn{color:#ffd88a}
 .abcstep b{font-family:var(--serif);font-size:21px}.abcstep p{margin:4px 0 0}.abcstep>div{min-width:0;flex:1}
 .aboutwill{border-top:4px solid var(--teal)}
 .willbooks{border-top:4px solid var(--gold)}
+.safefirst{border-top:4px solid var(--hard)}
+.steady{border-top:4px solid var(--teal)}.steadylist{list-style:none;padding:0;counter-reset:st}.steadylist li{counter-increment:st;display:flex;gap:12px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}.steadylist li::before{content:counter(st);flex:0 0 30px;height:30px;border-radius:50%;background:var(--teal);color:var(--bg);font-weight:700;display:flex;align-items:center;justify-content:center}.steadylist li:last-child::before{background:var(--gold)}.steadylist b{display:block}
+.steadycheck{border:1px dashed var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px}
 .wmail,[data-wmail]{font-weight:700;word-break:break-all}
 .bookbody h3.bkch{font-family:var(--serif);font-size:22px;margin:26px 0 8px;color:var(--teal)}.bookbody h3.bkch:first-child{margin-top:0}.bookbody p{line-height:1.65}
 </style>
@@ -388,7 +391,7 @@ body.night .linkbtn{color:#ffd88a}
 </section>
 
 <section class="view" id="test"><div class="card" id="quiz"></div></section>
-<section class="view" id="results"><div id="res"></div><p class="small restip">Your number doesn't define you, and it doesn't decide how God sees you. <a href="#good">Read the Good News</a>.</p><p class="small restip">Did this help? Contributions help this resource grow. <button class="linkbtn" data-gotip>Make a contribution</button></p></section>
+<section class="view" id="results"><div id="res"></div><p class="small restip">In a hard moment? <button class="linkbtn" data-gosteady>Start with "Steady first"</button>.</p><p class="small restip">Your number doesn't define you, and it doesn't decide how God sees you. <a href="#good">Read the Good News</a>.</p><p class="small restip">Did this help? Contributions help this resource grow. <button class="linkbtn" data-gotip>Make a contribution</button></p></section>
 
 <section class="view" id="history">
   <h2>History</h2>
@@ -503,6 +506,7 @@ body.night .linkbtn{color:#ffd88a}
   <div class="card"><h3 style="margin-top:0">What children carry</h3>
 <p>Every child needs to be loved and cared for, and to have a safe base to explore from and become themselves. Kids absorb short messages from us, in words and in how we act: "work hard," "don't be a bother," "be careful." Years later, a parent's "work hard" can become a grown child's "I can't stop."</p>
 <p>Family counselors also notice that one child can end up carrying the shadow of the whole family. When a child's behavior is hard, it may be pointing at something the family hasn't faced. The help comes when the family looks for what that behavior is saying and makes room for the child's view.</p>
+<p><b>Take care of yourself too.</b> A parent who is running on empty can't protect anyone well. Rest, help, and limits aren't selfish. They're part of caring for your kids.</p>
 <p><b>A question for parents:</b> which of the messages you grew up with do you hear coming out of your own mouth? Which ones do you want to keep, and which do you want to end with you?</p>
 <p class="small">This is for understanding yourself as a parent. It's not a way to diagnose or label a child.</p><p class="small"><a href="#shadow">Go deeper on the Shadow path</a></p></div>
 <div class="disc" data-disc="short"></div>
@@ -537,6 +541,15 @@ body.night .linkbtn{color:#ffd88a}
 <section class="view" id="care">
   <h2>Care and limits</h2>
   <div class="disc" data-disc="full"></div>
+  <div class="card safefirst"><h3 style="margin-top:0">Your safety comes first</h3>
+  <p>In emergency work, the first rule is scene safety. As a corpsman, I learned that if I go down, nobody gets care. As a nurse, if my safety and my patient's safety are in conflict, my safety comes first, because I can't protect anyone if I'm not protected.</p>
+  <p>The same rule applies here. If you're in danger, in an abusive situation, or not safe at home, getting safe comes before any quiz, reflection, or exercise in this app. Forgiveness never means staying in harm's way. Taking care of yourself isn't selfish when the goal is being able to care for others.</p>
+  <p>In an emergency, call <b class="emnum">911</b>. In crisis, call or text <b class="emnum">988</b>. For domestic violence, the National Domestic Violence Hotline is available at 1-800-799-7233.</p></div>
+  <div class="card steady" id="steadyCard"><h3 style="margin-top:0">Steady first: an order for hard moments</h3>
+  <p>In emergencies I was trained to treat in a set order: safety first, stop the worst bleeding, then airway, breathing, and so on, with pain managed last. It isn't that pain doesn't matter. It's that you stabilize before you treat the rest. I've found the same order works in hard emotional moments. This is a way to think, not medical or mental health care.</p>
+  <ol class="steadylist" id="steadyList"></ol>
+  <p class="small">Each type tends to skip a different step. You'll find yours on your type's profile in Learn.</p></div>
+
   <h3>What this is</h3>
   <p>A reflection tool built by William Gendron from his reading and his own understanding. It describes common patterns of motivation so you can recognize them in yourself and others and respond with more responsibility, respect, and grace.</p>
   <h3>What this is not</h3>
@@ -639,6 +652,7 @@ body.night .linkbtn{color:#ffd88a}
   <details class="acc"><summary>The Process Enneagram</summary><div class="in">
     <p>Gurdjieff taught the nine-pointed figure as a picture of processes, not personalities. Richard Knowles, working at DuPont starting in 1987, turned that idea into the Process Enneagram: a way for groups to work through a complex problem by talking through points such as identity, intention, structure, relationships, current state, tension, strategy, and learning. Catherine Taylor's 2013 guide describes using it to facilitate teams. It is a different use of the same symbol.</p>
   </div></details>
+  <div class="card"><h3 style="margin-top:0">Protect yourself so you can protect the team</h3><p>A leader who keeps themselves steady can protect the team. A leader who keeps sacrificing their own safety, rest, or health will eventually be unable to lead anyone. Setting limits isn't abandoning your people. It's how you stay available to them.</p></div>
   <div class="card"><h3 style="margin-top:0">Leading through conflict</h3>
 <p>I've led and trained teams in combat, in hospitals, and in classrooms. When a group is hurting, the loudest person isn't always the one who helps most. Often it's the person who listens to how people feel, or the one who can see the situation from a new angle. Many of them don't realize they're leading.</p>
 <ul><li><b>Groups have shadows too.</b> They find scapegoats or all go along to avoid conflict. Ask: who benefits? Treat doubt as useful.</li><li><b>Groups grow in spurts.</b> Conflict, then time to absorb what was learned, then trying it out.</li><li><b>Small steps feed back.</b> An intervention that seems tiny can change the whole system.</li><li><b>Give each side its dignity.</b> Healing starts only when people agree to look at the problem directly.</li></ul>
@@ -650,6 +664,7 @@ body.night .linkbtn{color:#ffd88a}
   <h2>Stress, resilience, and health</h2>
   <div class="care" style="border-color:#b23a2a"><b>Possible heart attack? Call <b class="emnum">911</b> now.</b> Chest pain, pressure, or discomfort; pain or discomfort in one or both arms, the back, neck, jaw, or stomach; shortness of breath; a cold sweat, nausea, or lightheadedness. Do not wait to see if it passes, and do not assume it is stress. Source: <a href="https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack">American Heart Association, Warning Signs of a Heart Attack</a>.</div>
   <div class="care">For ongoing sadness, anxiety, panic, or trouble getting through the day, talk with a doctor or licensed counselor. In crisis, call or text <b class="emnum">988</b>.</div>
+  <div class="card"><h3 style="margin-top:0">For caregivers, nurses, and first responders</h3><p>You can't pour from an empty cup, and you can't protect anyone if you go down. Eat, sleep, hydrate, and debrief after the hard calls. Know your limits and say them out loud. Ask for help before you're running on empty. Protecting yourself is part of protecting the people who count on you.</p></div>
   <p>This page helps you notice patterns of stress in daily life. It cannot tell you what is causing a physical symptom. That always needs its own check.</p>
   <label for="hSel">Type</label><select id="hSel"></select><p class="small" id="hSrc"></p>
   <div id="healthBox"></div>
@@ -984,7 +999,7 @@ the list isn’t finished. Amen.</p>
     <p>Take it one lamp at a time. You don't have to finish the path. You can stop anywhere, for as long as you need.</p>
   </div>
 
-  <div class="care">Shadow work can stir up strong feelings and old memories. Go slowly. Stop when you need to. Talk with someone you trust, a pastor, or a licensed counselor. In crisis, call or text <b class="emnum">988</b>. If anyone is in danger, call <b class="emnum">911</b>.</div>
+  <div class="care"><b>Your safety comes before any exercise here.</b> If you're not safe right now, stop and get safe first. Shadow work can stir up strong feelings and old memories. Go slowly. Stop when you need to. Talk with someone you trust, a pastor, or a licensed counselor. In crisis, call or text <b class="emnum">988</b>. If anyone is in danger, call <b class="emnum">911</b>.</div>
   <div class="disc" data-disc="full"></div>
   <p class="small srcline">This path is my own understanding, from what I've lived and seen in people over more than 25 years. Authors like Riso and Hudson, Palmer, Keyes, Zuercher, and Wagele helped me see it more clearly, and I'm grateful. See the <a href="#books">Book shelf</a>.</p>
 
@@ -1069,6 +1084,7 @@ the list isn’t finished. Amen.</p>
   <h3 class="mvmt"><span>II</span>Work it through<small>The climb</small></h3>
 
   <details class="acc station" data-st="hard"><summary><i class="lamp"></i><span><b>What your hard feeling may be asking</b><em>Anger, fear, and feeling low as signals</em></span></summary><div class="in">
+    <p class="small"><b>Pain comes last.</b> If you're in the middle of a hard moment, steady yourself first. <button class="linkbtn" data-gosteady>See "Steady first"</button></p>
     <p>We usually treat anger, anxiety, and feeling low as problems to numb with work, screens, food, or busyness. As a nurse I see them differently. In mild or moderate forms, they're like vital signs: signals that something needs attention. Sometimes they're the very thing that finally moves us out of an old habit.</p>
     <div id="hardBox"></div>
     <div class="care">Feelings that won't lift, panic, rage, or not being able to function are not just signals to sit with. They can be medical concerns, and they deserve a conversation with a doctor or counselor. If you're having thoughts of harming yourself, call or text <b class="emnum">988</b>.</div>
@@ -1129,6 +1145,7 @@ the list isn’t finished. Amen.</p>
 
   <details class="acc station" data-st="letters"><summary><i class="lamp"></i><span><b>Finishing old business</b><em>Letters, a parent's story, and gratitude</em></span></summary><div class="in">
     <div class="care"><b>Before you start:</b> this is the deepest exercise on the path. Exercises like this come from counseling, where people have a counselor beside them. Do it slowly, maybe over several weeks, and with someone you trust nearby. You never have to send these letters. Your parent as they are now is not the parent of your childhood.</div>
+    <p class="small">Do this when you're steady, not in the middle of a hard day. Pain comes last.</p>
     <button class="btn ghost" id="letOpen">I understand, show this part</button>
     <div id="letWrap" class="hide"></div>
   </div></details>
@@ -1136,6 +1153,7 @@ the list isn’t finished. Amen.</p>
   <h3 class="mvmt"><span>III</span>Walk in the light<small>Daily practice and new choices</small></h3>
 
   <details class="acc station" data-st="examen"><summary><i class="lamp"></i><span><b>Daily shadow examen</b><em>A three-minute look back with God</em></span></summary><div class="in">
+    <div class="steadycheck"><b>Steady first.</b> Before you reflect: Are you safe? Breathing slowly? Calm enough to think? If not, stabilize first and come back later. <button class="linkbtn" data-gosteady>See the full order</button></div>
     <p>A five-step check-in based on the old Christian practice of the examen: a few minutes looking back on your day with God. Use it after a moment when your reaction was bigger than the situation.</p>
     <div class="card" id="exBox"></div>
     <h3>Your patterns</h3>
@@ -1231,7 +1249,7 @@ prompts:["Where did I choose being right over being kind today?","What is one th
 {n:2,name:"The Caregiver",also:"Riso and Hudson: Helper. Palmer: Giver. Wagele: Helper.",c:"Heart",
 desire:"To be loved and wanted.",fear:"Being unwanted or unworthy of love.",sin:"Pride (seeing self only as the giver, never the one in need)",virtue:"Humility",
 strengths:"Warm, generous, perceptive about people, hospitable, quick to show up.",watch:"People-pleasing, unspoken expectations, flattery, burnout.",
-growth:"Name your own needs out loud. Give without keeping score.",
+growth:"Name your own needs out loud. Give without keeping score. Taking care of yourself is part of taking care of others.",
 gq:"honest about their own feelings and needs",sq:"controlling and demanding",g:4,x:8,
 lie:"I must be needed to be loved.",truth:"You are loved without being useful.",
 verse:["1 John 4:19","We love because he first loved us."],
@@ -1324,20 +1342,20 @@ pray:"Praise and celebration. Growth is staying with God in silence and in pain.
 pStr:"Fun, adventurous, optimistic.",pWatch:"Inconsistent follow-through and avoiding hard talks.",
 kNotice:"Energetic, easily bored, avoids sad things.",kNeed:"Fun with structure, and help finishing things and feeling feelings.",
 prompts:["What feeling did I try to outrun today?","What can I finish before I start something new?","Where did I find joy in something simple?"]},
-{n:8,name:"The Protector",also:"Riso and Hudson: Challenger. Palmer: Boss. Wagele: Asserter.",c:"Gut",
-desire:"To protect yourself and stay in charge of your life.",fear:"Being harmed or controlled by others.",sin:"Excess (a craving for intensity and control, traditionally called lust)",virtue:"Innocence (openness without armor)",
-strengths:"Decisive, protective, honest, strong under pressure, defends the weak.",watch:"Domineering, intensity, refusing vulnerability.",
-growth:"Lead with listening. Let trusted people see your softer side.",
+{n:8,wnote:"As a corpsman with the Marines, my job was to protect every one of them. But I learned fast: if I go down, nobody gets care. Return fire, get to cover, then treat. In the hospital it's the same rule: scene safety first. If my safety and my patient's safety are in conflict, my safety comes first, because I can't protect anyone if I'm not protected. Healthy Eights understand this better than anyone. Protecting yourself isn't selfish when the goal is protecting everyone else.",name:"The Protector",also:"Riso and Hudson: Challenger. Palmer: Boss. Wagele: Asserter.",c:"Gut",
+desire:"To stay strong and safe, so they can protect themselves and the people they're responsible for.",fear:"Being harmed or controlled by others.",sin:"Excess (a craving for intensity and control, traditionally called lust)",virtue:"Innocence (openness without armor)",
+strengths:"Decisive, protective, honest, strong under pressure, defends the weak. Knows that a protector who goes down can't protect anyone.",watch:"Domineering, intensity, refusing vulnerability.",
+growth:"Protect yourself on purpose, so your strength lasts, then use it for others. Lead with listening. Let trusted people see your softer side.",
 gq:"caring, open-hearted, and tender",sq:"withdrawn, secretive, and fearful",g:2,x:5,
-lie:"I must be strong to be safe.",truth:"God's strength shows up in your weakness.",
+lie:"I have to carry all of it alone.",truth:"Your strength matters, and you don't carry it alone. God's power is made perfect in weakness.",
 verse:["2 Corinthians 12:9","But he said to me, “My grace is sufficient for you, for my power is made perfect in weakness.”",true],
-prayer:"God, You are my protector. Help me lay down control and let others see my heart. Use my strength to serve, not to dominate. Amen.",
+prayer:"God, You are my protector. Help me keep myself steady so I can protect the people You've given me, and trust You with what I can't control. Use my strength to serve, not to dominate. Amen.",
 shadow:"Vulnerability, tenderness, and the fear of being hurt.",shadowP:"Tell someone you trust one thing that hurt you.",
 lost:"It is not OK to be vulnerable or to trust anyone.",heal:"You will not be betrayed.",
-h:["Big-hearted and protective. Uses strength to serve others.","Domineering, confrontational, and controlling.","Ruthless and destructive. May intimidate or harm to stay in control."],
+h:["Big-hearted and protective. Uses strength to serve others.","Domineering, confrontational, and controlling.","Protection turns into control. May intimidate or overpower people to feel safe."],
 love:"Needs directness, loyalty, and someone strong enough to push back.",family:"Wants to protect and be respected.",work:"Excels with authority and fast decisions.",
 pray:"Honest, direct prayer. Growth is surrender and tenderness before God.",guide:"Respects directness. Softness must come from strength.",comp:"Needing to be against",gift:"Innocence, and strength used for others",
-pStr:"Protective, strong, honest.",pWatch:"Being too forceful. Children may fear their anger.",
+pStr:"Protective, strong, honest.",pWatch:"Being too forceful. Watch your intensity. Kids need to feel your strength is for them, not against them.",
 kNotice:"Strong-willed, protective, tests limits.",kNeed:"Firm, fair limits and safe places to be tender.",
 prompts:["When did I use my strength to protect, and when to control?","What hurt am I covering with toughness?","Who did I listen to fully today?"]},
 {n:9,name:"The Harmonizer",also:"Riso and Hudson: Peacemaker. Palmer: Mediator. Wagele: Peacemaker.",c:"Gut",
@@ -1519,7 +1537,7 @@ const SHD={
 5:{mask:"Calm, detached, self-sufficient.",project:"Neediness, emotional excess, and people who intrude.",triggers:"Demands on time and energy, feeling incompetent, surprises.",leaks:"Withholding, disappearing, condescension, cynicism, neglecting the body.",golden:"Warmth, presence, and confident action.",qs:["What am I holding back from the people I love?","Where am I hiding in my head instead of showing up?","What need did I deny today?"],confess:"God, I confess the ways I hold back from You and from others. Forgive my withholding. Teach me that You are enough to share from. Amen."},
 6:{mask:"Loyal, responsible, prepared.",project:"Recklessness, untrustworthy people, and those who abuse authority.",triggers:"Uncertainty, betrayal, unclear leadership.",leaks:"Worst-case thinking, suspicion, testing people, defensiveness, sudden rebellion.",golden:"Inner authority, courage, and calm trust.",qs:["What am I afraid of that I have not named?","Where do I give my authority away?","Who am I testing, and why?"],confess:"Father, I confess the fear I let lead me and the trust I withhold. Forgive me for seeking security everywhere but in You. Give me courage. Amen."},
 7:{mask:"Happy, upbeat, always fine.",project:"Negativity, complainers, and people who slow them down or limit them.",triggers:"Boredom, restriction, sadness, being pinned down.",leaks:"Busyness, overindulgence, rationalizing, changing the subject, broken commitments.",golden:"Depth, contentment, and the ability to grieve.",qs:["What pain am I running from?","What commitment am I avoiding?","Where can I be content with what is already here?"],confess:"Lord, I confess the ways I run from pain, and from You in it. Forgive my excess and avoidance. Teach me contentment in Your presence. Amen."},
-8:{mask:"Strong, in control, unshakable.",project:"Weakness, dishonesty, and people who manipulate or hide.",triggers:"Being controlled, betrayal, injustice, feeling vulnerable.",leaks:"Intimidation, anger bigger than the situation, excess, refusing to apologize.",golden:"Tenderness, gentleness, and receiving care.",qs:["What hurt am I covering with anger?","Where am I controlling because I am afraid?","Who have I overpowered instead of heard?"],confess:"God, I confess the control I grab and the walls I build. Forgive my harshness. Let me be safe enough in You to be gentle. Amen."},
+8:{mask:"Strong, in control, unshakable.",project:"Weakness, dishonesty, and people who manipulate or hide.",triggers:"Being controlled, betrayal, injustice, feeling vulnerable.",leaks:"Intensity bigger than the situation, overpowering people, excess, refusing to apologize.",golden:"Tenderness, gentleness, and receiving care.",qs:["What hurt am I covering with anger?","Where am I controlling because I am afraid?","Who have I overpowered instead of heard?"],confess:"God, I confess the control I grab and the walls I build. Forgive my harshness. Let me be safe enough in You to be gentle. Amen."},
 9:{mask:"Easygoing, content, fine with anything.",project:"Aggressive, pushy, demanding people.",triggers:"Conflict, pressure, being rushed, having to choose.",leaks:"Stubbornness, procrastination, numbing out with screens or food, quiet resistance.",golden:"Healthy anger, conviction, and a clear voice.",qs:["What am I angry about that I have not admitted?","What do I want that I have stopped asking for?","Where have I fallen asleep to my own life?"],confess:"Lord, I confess that I have fallen asleep to my own life and called it peace. Forgive my silence. Wake me up to what matters to You. Amen."}};
 
 const MIRROR=[["Sloppy or careless",[1]],["Breaking rules without consequences",[1,6]],["Selfish",[2]],["Needy or clingy",[5,8]],["Lazy or unmotivated",[3,1]],["Fake or image-focused",[4,6]],["Shallow",[4]],["Overly emotional",[5,3]],["Intrusive or prying",[5]],["Reckless",[6,1]],["Untrustworthy",[6]],["Negative or complaining",[7]],["Controlling or bossy",[8,9,7]],["Weak or passive",[8]],["Pushy or aggressive",[9,2]],["Indecisive",[8,3]],["Arrogant or proud",[2,8,4]],["Cold or distant",[2,4]]];
@@ -1539,7 +1557,7 @@ const PRAC=[
 ["Unsent letter","Write a letter to someone you resent. Say everything. Do not send it. Then pray over it and ask God what forgiveness would look like.","Be kind and compassionate to one another, forgiving each other, just as in Christ God forgave you. (Ephesians 4:32, NIV)"]];
 
 // leadership (Singletary, Wilson) and church life (Wilson), written fresh
-const LEAD={1:"Leads with integrity, high standards, and fairness. Blind spot: micromanaging and criticism.",2:"Leads by serving and building relationships. Blind spot: avoiding hard decisions and burning out.",3:"Leads with vision, energy, and results. Blind spot: image over substance, and treating people like projects.",4:"Leads with authenticity, creativity, and meaning. Blind spot: moodiness and taking things personally.",5:"Leads with expertise, calm analysis, and strategy. Blind spot: distance and under-communicating.",6:"Leads with loyalty, preparation, and care for the team. Blind spot: worst-case thinking and slow decisions.",7:"Leads with optimism, ideas, and energy. Blind spot: follow-through and avoiding hard conversations.",8:"Leads with decisiveness, protection, and courage. Blind spot: steamrolling and intimidation.",9:"Leads by building consensus and calm. Blind spot: avoiding conflict and delaying decisions."};
+const LEAD={1:"Leads with integrity, high standards, and fairness. Blind spot: micromanaging and criticism.",2:"Leads by serving and building relationships. Blind spot: avoiding hard decisions and burning out.",3:"Leads with vision, energy, and results. Blind spot: image over substance, and treating people like projects.",4:"Leads with authenticity, creativity, and meaning. Blind spot: moodiness and taking things personally.",5:"Leads with expertise, calm analysis, and strategy. Blind spot: distance and under-communicating.",6:"Leads with loyalty, preparation, and care for the team. Blind spot: worst-case thinking and slow decisions.",7:"Leads with optimism, ideas, and energy. Blind spot: follow-through and avoiding hard conversations.",8:"Leads with decisiveness, protection, and courage. At their best, they keep themselves steady so they can protect the whole team. Blind spot: steamrolling and intimidation.",9:"Leads by building consensus and calm. Blind spot: avoiding conflict and delaying decisions."};
 const CHURCH={1:"Values reverence, order, and sound teaching. Often serves well in administration and roles that need integrity. Watch for judging how others worship.",2:"Values warmth, hospitality, and connection. Often serves in care, welcome, and prayer ministries. Watch for over-serving and burnout.",3:"Values excellence and purpose. Often serves by leading teams and in visible roles. Watch for performing for approval.",4:"Values beauty, depth, and honest expression, including lament and the arts. Often serves in creative and comfort ministries. Watch for feeling like an outsider.",5:"Values deep teaching and quiet reflection. Often serves in study, teaching, and behind-the-scenes problem solving. Watch for staying on the edges.",6:"Values faithful community and trustworthy leaders. Often serves in small groups, safety, and steady long-term roles. Watch for suspicion of change.",7:"Values joyful, celebratory worship. Often serves in events, outreach, and new ideas. Watch for skipping the hard seasons.",8:"Values honesty and a church that acts. Often serves in justice, protection, and leading through crisis. Watch for overpowering others.",9:"Values peaceful, contemplative worship and unity. Often serves in mediation, hospitality, and steady support. Watch for disappearing into the crowd."};
 // defense mechanisms (as described by Naranjo, Palmer, Wagner and others)
 const DEF={1:["Reaction formation","Feeling one thing and showing the opposite, such as irritation covered by extra politeness."],2:["Repression","Pushing their own needs and feelings out of awareness."],3:["Identification","Becoming the role or image so fully that the real self gets lost."],4:["Introjection","Taking criticism or loss inward and turning it against themselves."],5:["Isolation","Cutting feelings off from thoughts, keeping life in separate compartments."],6:["Projection","Seeing their own fears, doubts, or hostility in other people."],7:["Rationalization","Explaining away pain or wrongdoing with a positive spin."],8:["Denial","Refusing to admit weakness, limits, or hurt."],9:["Narcotization","Numbing out with routine, comfort, or distraction."]};
@@ -1696,15 +1714,16 @@ const KY={
  mature:"Playfulness that lifts a whole group, joined to real depth.",
  hard:["Fear, and the pain under it","Distractions stop only when serious pain comes in. Pain focuses attention. Facing what I fear is part of the price of healing."],
  betray:"Rationalization. After idealizing someone, I suddenly see only their faults."},
-8:{prog:"The Shield",gift:"Protecting the underdog.",self:"I can do it. I'm strong.",issue:"Lust: excess, and treating people as objects",rejected:"Weakness",comp:"Justice on my own terms",strength:"Trust, and a kind of innocence",defense:"Denial",talk:"Commands",
- preocc:["Controlling impulses and aggression","Swinging between strict and indulgent","Controlling space, things, and people with influence","Too much, too loud","All-or-nothing thinking, with little room for other views","A real passion for justice and protecting others"],
+8:{prog:"The Shield",gift:"Protecting the underdog, and keeping myself strong enough to do it.",self:"I can do it. I'm strong.",issue:"Excess: when protecting myself crosses into overpowering others",rejected:"Weakness",comp:"Justice on my own terms",strength:"Trust, and a kind of innocence",defense:"Denial",talk:"Direct, and sometimes too forceful",
+ preocc:["Controlling impulses and aggression","Swinging between strict and indulgent","Controlling space, things, and people with influence","Turning up the intensity","All-or-nothing thinking, with little room for other views","A real passion for justice and protecting others"],
+ will:"As a corpsman with the Marines, my job was to protect every one of them. But I learned fast: if I go down, nobody gets care. Return fire, get to cover, then treat. In the hospital it's the same rule: scene safety first. If my safety and my patient's safety are in conflict, my safety comes first, because I can't protect anyone if I'm not protected. Healthy Eights understand this better than anyone. Protecting yourself isn't selfish when the goal is protecting everyone else.",
  task:"Truth and justice in each moment. Accepting my own weakness is what makes wholeness possible.",
  msgs:["Don't be you.","Don't feel what you feel."],strategy:"Take control and stay on top. Define the game instead of being defined by it. Deny my own vulnerability.",
  dodge:["Turning hurt into anger","Making adversaries without noticing","Turning up the intensity when a smaller want would do","Forgetting yesterday's insight","Refusing help even when it costs more"],
  revise:["Notice how hard it is to tolerate feeling vulnerable.","Allow a wider range of feelings.","Move from dominating to partnering.","Keep someone close who is steady, meets me on my ground, and doesn't back down.","Repeat insights so denial doesn't erase them."],
- mature:"Compassionate strength that accepts weakness as part of being human.",
+ mature:"Compassionate strength: protecting myself so I can protect others, and accepting weakness as part of being human.",
  hard:["Anger","Anger gives power for justice. The trouble is justice on my own terms. Only by knowing my own weakness can I aim anger well."],
- betray:"Revenge. An eye for an eye. It settles the score but doesn't change me."},
+ betray:"Wanting to settle the score. It may feel like justice, but it doesn't heal me."},
 9:{prog:"The Quiet Yes",gift:"Peaceful awareness. Seeing every side.",self:"I'm easygoing.",issue:"Laziness of the self: forgetting my own priorities",rejected:"Conflict",comp:"Indecision and inaction",strength:"Action, and love",defense:"Numbing out: turning down the volume on what I feel",talk:"Long, winding stories",
  preocc:["Swaying between belief and doubt","Swapping real needs for substitutes like food, routine, or information","Trouble saying no","Holding in energy and anger","Stubbornness and quiet resistance","Supporting other people's views more easily than holding my own"],
  task:"Love guided by the strength to act fittingly in any situation, including conflict.",
@@ -1726,6 +1745,24 @@ const CONFLICT=[["Inside me","A blow to my self-esteem. I deny it, explain it aw
 const PARTS=[["The Critic","Keeps standards high and points out what's wrong",1],["The Helper","Notices needs and steps in",2],["The Achiever","Gets it done and keeps the image sharp",3],["The Artist","Feels deeply and longs for what's missing",4],["The Observer","Steps back, studies, conserves energy",5],["The Watchman","Scans for danger and tests trust",6],["The Planner","Keeps options open and the mood up",7],["The Boss","Takes charge and protects",8],["The Peacekeeper","Smooths things over and goes along",9]];
 const MEETQ=["What job do you do in the way I'm living my life?","What do you need?","What do you enjoy, and how often do you get to do it?","What price do you fear if I change?"];
 const TALKTOPIC={1:"how resentment shows up for me",2:"avoiding my own needs",3:"how I tie my worth to performance",4:"envy and the pull of what's missing",5:"how I hold back time and energy",6:"how fear and doubt run my choices",7:"how I escape pain",8:"how I handle feeling weak",9:"how I forget my own priorities"};
+
+/* Steady first: Will's priority order for hard moments (same order he uses in emergency care) */
+const STEADY=[["Safety","Are you and the people around you safe? If not, get safe first. Nothing else matters until this is handled."],
+["Stop the biggest bleed","What's doing the most damage right now? Stop that first: end the argument, step away, put the phone down, leave the room."],
+["Airway","Can you say what's happening and what you need? Get the words out, even if it's just to one person."],
+["Breathing","Breathe. Slow down before you decide anything. A few slow breaths change what you're able to see."],
+["Circulation","Get connected again: a trusted person, water, food, movement. Get what you need flowing."],
+["Head and temperature","Are you running hot, like anger or panic, or cold, like shut down and numb? Bring it back toward the middle before you act."],
+["Pain","Only now deal with the deeper hurt: reflection, shadow work, forgiveness, the hard conversation. Pain comes last, not because it doesn't matter, but because it heals better once you're stable."]];
+const SKIP={1:"Breathing. I tend to jump straight to fixing without a pause, often running hot.",
+2:"Safety and airway. I tend to protect everyone else first and not say what I need.",
+3:"Breathing, and the pain at the end. I tend to keep performing and never stop to feel the hurt.",
+4:"I tend to jump straight to the pain, processing the hurt before things are stable.",
+5:"Circulation. I tend to pull away instead of getting connected.",
+6:"I tend to get stuck on safety, scanning for threats. The step to practice: check whether the danger is real, then move on.",
+7:"The pain at the end. I tend to distract myself and never treat the hurt.",
+8:"I tend to charge straight at the biggest bleed, often running hot, and can forget my own safety.",
+9:"Stopping the bleed, and airway. I tend to let the damage continue to keep the peace, and not speak up."};
 
 {
 const $=id=>document.getElementById(id);
@@ -1777,9 +1814,9 @@ const vref=v=>`${v[0]}, NIV${v[2]?', excerpt':''}`;
 const stOf=n=>Object.keys(STANCE).find(k=>STANCE[k].ns.includes(n));
 function arrowsText(t){return`Riso and Hudson describe a possible growth direction toward ${t.g}, where someone with this pattern may become more ${t.gq}, and a possible stress direction toward ${t.x}, where they may become ${t.sq}. Other teachers describe the lines differently, and researchers are just beginning to study them.`}
 function profile(t,full){
-  let h=`<dl><dt>Also called in books</dt><dd>${t.also}</dd><dt>Center</dt><dd>${t.c}</dd><dt>Core desire</dt><dd>${t.desire}</dd><dt>Core fear</dt><dd>${t.fear}</dd>
+  let h=`<dl>${t.wnote?`<dt>From Will</dt><dd>${t.wnote}</dd>`:''}<dt>Also called in books</dt><dd>${t.also}</dd><dt>Center</dt><dd>${t.c}</dd><dt>Core desire</dt><dd>${t.desire}</dd><dt>Core fear</dt><dd>${t.fear}</dd>
   <dt>Will's name for this pattern</dt><dd>${KY[t.n].prog}. Shadow issue: ${KY[t.n].issue.toLowerCase()}. The strength it needs: ${KY[t.n].strength.toLowerCase()}. See Shadow work for more.</dd><dt>Passion (root struggle) and virtue</dt><dd>${t.sin}.${TRAD[t.n].toLowerCase()!==t.sin.split(' (')[0].toLowerCase()?` Traditional name: ${TRAD[t.n].toLowerCase()}; this app uses ${t.sin.split(' (')[0].toLowerCase()} (see Learn, Passions and virtues).`:''} Grows toward ${t.virtue.toLowerCase()}.</dd><dt>Strengths</dt><dd>${t.strengths}</dd><dt>Watch for</dt><dd>${t.watch}</dd>
-  <dt>Growth practice</dt><dd>${t.growth}</dd><dt>As a leader</dt><dd>${LEAD[t.n]}</dd><dt>In church life</dt><dd>${CHURCH[t.n]}</dd><dt>A defense pattern teachers link to this type</dt><dd>${DEF[t.n][0]}: ${DEF[t.n][1]}</dd><dt>Stance and repressed center</dt><dd>${stOf(t.n)} stance (how this type tends to move toward the world). May pay less attention to ${STANCE[stOf(t.n)].rep.toLowerCase()}.</dd><dt>Arrows (one school's model)</dt><dd>${arrowsText(t)}</dd><dt>Wings (the neighboring types)</dt><dd>${t.n}w${nb(t.n)[0]}: ${WINGS[t.n+'w'+nb(t.n)[0]]}<br>${t.n}w${nb(t.n)[1]}: ${WINGS[t.n+'w'+nb(t.n)[1]]}</dd></dl>`;
+  <dt>Growth practice</dt><dd>${t.growth}</dd><dt>Step I tend to skip in a hard moment</dt><dd>${SKIP[t.n]} <button class="linkbtn" data-gosteady>See "Steady first"</button></dd><dt>As a leader</dt><dd>${LEAD[t.n]}</dd><dt>In church life</dt><dd>${CHURCH[t.n]}</dd><dt>A defense pattern teachers link to this type</dt><dd>${DEF[t.n][0]}: ${DEF[t.n][1]}</dd><dt>Stance and repressed center</dt><dd>${stOf(t.n)} stance (how this type tends to move toward the world). May pay less attention to ${STANCE[stOf(t.n)].rep.toLowerCase()}.</dd><dt>Arrows (one school's model)</dt><dd>${arrowsText(t)}</dd><dt>Wings (the neighboring types)</dt><dd>${t.n}w${nb(t.n)[0]}: ${WINGS[t.n+'w'+nb(t.n)[0]]}<br>${t.n}w${nb(t.n)[1]}: ${WINGS[t.n+'w'+nb(t.n)[1]]}</dd></dl>`;
   if(full)h+=faith(t);
   return h;
 }
@@ -2338,7 +2375,7 @@ function drawBet(){const w=$('betWrap');const s=bet.step;const nav=`<div class="
   if(s===0)b=`<h4>1. Remember</h4><p>Start simple: what betrayal comes to mind first? Then think of one you lived through yourself.</p><label for="bt0">A betrayal I experienced (a few words is enough)</label><textarea id="bt0" rows="2">${esc(bet.a[0])}</textarea>`;
   if(s===1)b=`<h4>2. Your first response</h4><p>What did you feel first? What did you do: fight, run, explain it away, or decide nothing could be done? Tap the one closest to your reaction.</p><div class="opts" id="betOpts"></div><div id="betReveal"></div>`;
   if(s===2)b=`<h4>3. Withstand the storm</h4><p>The task now is to ride out the storm, notice your pattern in it, and wrestle with it honestly. Two things matter here:</p><ul><li><b>The one betrayed is not to blame.</b> Seeing your pattern doesn't make it your fault.</li><li><b>Betrayal is often also disillusionment.</b> It's painful, but it can break an illusion we were living in, and help us see others and ourselves as we really are.</li></ul><label for="bt1">What illusion, if any, did this break?</label><textarea id="bt1" rows="2">${esc(bet.a[1])}</textarea>`;
-  if(s===3)b=`<h4>4. Forgiveness</h4><p>I want to be careful here:</p><ul><li>Forgiving is not excusing. What happened was wrong.</li><li>Forgiveness means I stop holding on to the story. I let go of my claim to settle the score.</li><li>Reconciling with the person may never happen, and sometimes it shouldn't. Each situation needs its own response.</li><li>Trust and betrayal belong together. Only someone we trusted can betray us.</li></ul><div class="verse">Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you.<cite>Colossians 3:13, NIV</cite></div><label for="bt2">One step toward letting go of the story (it can be small)</label><textarea id="bt2" rows="2">${esc(bet.a[2])}</textarea>`;
+  if(s===3)b=`<h4>4. Forgiveness</h4><p>I want to be careful here:</p><ul><li>Forgiving is not excusing. What happened was wrong.</li><li>Forgiveness never means staying in harm's way. Your safety comes first.</li><li>Forgiveness means I stop holding on to the story. I let go of my claim to settle the score.</li><li>Reconciling with the person may never happen, and sometimes it shouldn't. Each situation needs its own response.</li><li>Trust and betrayal belong together. Only someone we trusted can betray us.</li></ul><div class="verse">Bear with each other and forgive one another if any of you has a grievance against someone. Forgive as the Lord forgave you.<cite>Colossians 3:13, NIV</cite></div><label for="bt2">One step toward letting go of the story (it can be small)</label><textarea id="bt2" rows="2">${esc(bet.a[2])}</textarea>`;
   if(s===4)b=`<h4>5. Jesus knows this</h4><p>Jesus was betrayed by Judas, denied by Peter, and felt forsaken on the cross. He knows this hurt from the inside.</p><div class="verse">Judas, are you betraying the Son of Man with a kiss?<cite>Luke 22:48, NIV (excerpt)</cite></div><div class="verse">My God, my God, why have you forsaken me?<cite>Matthew 27:46, NIV (excerpt)</cite></div><p>And after Peter's denial, Jesus came back to him on the shore and gave him work to do: "Feed my sheep" (John 21:17, NIV). Restoration is possible. It isn't required of you on any schedule.</p><p class="prayer">Jesus, You were betrayed by a friend. You know this hurt from the inside. Help me stop carrying the story, protect me where I need protecting, and heal what was broken. Amen.</p><div class="row"><button class="btn" id="betSave">Save to journal</button><button class="btn ghost" id="betClear">Clear my answers</button><span class="small" id="betMsg"></span></div>`;
   w.innerHTML=prog+b+nav;
   ['bt0','bt1','bt2'].forEach((id,i)=>{if($(id))$(id).oninput=e=>bet.a[i]=e.target.value});
@@ -2439,6 +2476,9 @@ const WM=['will','gendron'].join('.')+String.fromCharCode(64)+['gmail','com'].jo
 document.querySelectorAll('[data-wmail]').forEach(e=>e.textContent=WM);
 document.querySelectorAll('[data-wmail-link]').forEach(a=>{a.href='mailto:'+WM+'?subject='+encodeURIComponent('One Will, Nine Ways')});
 $('bkMail').onclick=()=>{const t=$('bkFb').value.trim();location.href='mailto:'+WM+'?subject='+encodeURIComponent("Feedback on Where There's a Will, There's Room to Grow")+'&body='+encodeURIComponent(t||'')};
+/* steady first */
+$('steadyList').innerHTML=STEADY.map(x=>`<li><span><b>${x[0]}</b>${x[1]}</span></li>`).join('');
+document.addEventListener('click',e=>{const g=e.target.closest('[data-gosteady]');if(!g)return;e.preventDefault();location.hash='care';setTimeout(()=>{const c=$('steadyCard');if(c){c.scrollIntoView({block:'start'});const h=c.querySelector('h3');h.setAttribute('tabindex','-1');h.focus({preventScroll:true})}},80)});
 /* church search */
 function zipGo(kind){const z=($('zipIn').value||'').replace(/\D/g,'').slice(0,5);if(z.length!==5){$('zipMsg').textContent='Enter a 5-digit ZIP code.';$('zipIn').focus();return}
   const q=encodeURIComponent('churches near '+z);const url=kind==='a'?'https://maps.apple.com/?q='+q:'https://www.google.com/maps/search/'+q;
